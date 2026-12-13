@@ -5,6 +5,7 @@
 import io, re, os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+HAS_CASES = os.path.exists(os.path.join(ROOT, "case-studies.html"))
 
 I = {
  "failure": '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/><path d="M7.5 10.5h6M10.5 7.5v6" stroke-opacity=".5"/></svg>',
@@ -118,6 +119,7 @@ def build(page):
     home = ' aria-current="page"' if page == "index.html" else ""
     about = ' aria-current="page"' if page == "about.html" else ""
     ins = ' aria-current="page"' if page == "insights.html" else ""
+    cs = ' aria-current="page"' if page.startswith("case-stud") else ""
     contact = ' aria-current="page"' if page == "contact.html" else ""
     capcur = " is-current" if page == "capabilities.html" else ""
     indcur = " is-current" if page == "industries.html" else ""
@@ -137,6 +139,8 @@ def build(page):
           '                  aria-expanded="false" aria-controls="menu-industries">Industries %s</button>\n'
           '        </li>\n' % (indcur, CHEV))
     h += '        <li><a class="nav__link" href="about.html"%s>About</a></li>\n' % about
+    if HAS_CASES:
+        h += '        <li><a class="nav__link" href="case-studies.html"%s>Case Studies</a></li>\n' % cs
     h += '        <li><a class="nav__link" href="insights.html"%s>Insights</a></li>\n' % ins
     h += '        <li><a class="nav__link" href="https://data.greenchemx.com/">Database</a></li>\n'
     h += '      </ul>\n\n'
@@ -182,6 +186,8 @@ def build(page):
     d += '      </ul>\n    </details>\n'
 
     d += '    <a class="mobile-nav__link" href="about.html"%s>About</a>\n' % about
+    if HAS_CASES:
+        d += '    <a class="mobile-nav__link" href="case-studies.html"%s>Case Studies</a>\n' % cs
     d += '    <a class="mobile-nav__link" href="insights.html"%s>Insights</a>\n' % ins
     d += '    <a class="mobile-nav__link" href="https://data.greenchemx.com/">Database</a>\n'
     d += '  </nav>\n\n'
@@ -192,6 +198,10 @@ def build(page):
 
 pages = ["index.html", "capabilities.html", "industries.html",
          "about.html", "insights.html", "contact.html"]
+# Article pages carry the same header; the Case Studies entry appears once that page exists.
+import glob
+pages += sorted(os.path.basename(f) for f in glob.glob(os.path.join(ROOT, "case-stud*.html")))
+pages += sorted(os.path.basename(f) for f in glob.glob(os.path.join(ROOT, "insight-*.html")))
 
 pat = re.compile(r'<header class="site-header".*?(?=<main id="main">)', re.S)
 
