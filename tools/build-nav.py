@@ -118,7 +118,6 @@ def build(page):
     home = ' aria-current="page"' if page == "index.html" else ""
     about = ' aria-current="page"' if page == "about.html" else ""
     ins = ' aria-current="page"' if page == "insights.html" else ""
-    cs = ' aria-current="page"' if page.startswith("case-stud") else ""
     contact = ' aria-current="page"' if page == "contact.html" else ""
     capcur = " is-current" if page == "capabilities.html" else ""
     indcur = " is-current" if page == "industries.html" else ""
@@ -138,7 +137,6 @@ def build(page):
           '                  aria-expanded="false" aria-controls="menu-industries">Industries %s</button>\n'
           '        </li>\n' % (indcur, CHEV))
     h += '        <li><a class="nav__link" href="about.html"%s>About</a></li>\n' % about
-    h += '        <li><a class="nav__link" href="case-studies.html"%s>Case Studies</a></li>\n' % cs
     h += '        <li><a class="nav__link" href="insights.html"%s>Insights</a></li>\n' % ins
     h += '        <li><a class="nav__link" href="https://data.greenchemx.com/">Database</a></li>\n'
     h += '      </ul>\n\n'
@@ -184,7 +182,6 @@ def build(page):
     d += '      </ul>\n    </details>\n'
 
     d += '    <a class="mobile-nav__link" href="about.html"%s>About</a>\n' % about
-    d += '    <a class="mobile-nav__link" href="case-studies.html"%s>Case Studies</a>\n' % cs
     d += '    <a class="mobile-nav__link" href="insights.html"%s>Insights</a>\n' % ins
     d += '    <a class="mobile-nav__link" href="https://data.greenchemx.com/">Database</a>\n'
     d += '  </nav>\n\n'
@@ -194,8 +191,7 @@ def build(page):
     return h + d
 
 pages = ["index.html", "capabilities.html", "industries.html",
-         "about.html", "insights.html", "contact.html",
-         "case-studies.html", "case-study-drone-bond-xps.html"]
+         "about.html", "insights.html", "contact.html"]
 
 pat = re.compile(r'<header class="site-header".*?(?=<main id="main">)', re.S)
 
