@@ -773,3 +773,7 @@ button { font: inherit; color: inherit; }
 @media (min-width: 701px) {
   .dossier__grid--3 .dossier__block h3 { min-height: 47px; display: flex; align-items: flex-end; }
 }
+.split__title { font-size: 40px; line-height: 1.12; }
+.principles span span.confirm-tag { color: var(--note-light); }
+@media (max-width: 700px) { .split__title { font-size: 30px; } }
+@media (max-width: 700px) { .profile__photo { max-width: 180px; } }
