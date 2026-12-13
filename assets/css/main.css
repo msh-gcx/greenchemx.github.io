@@ -940,7 +940,18 @@ p {
   display: inline-flex;
 }
 
-@media (min-width: 64rem) {
+/* Menu labels never wrap; the full menu shows from 80rem, the drawer below that. */
+.nav__link {
+  white-space: nowrap;
+}
+
+@media (min-width: 80rem) and (max-width: 87.5rem) {
+  .nav__link {
+    padding: 0.5rem 0.55rem;
+  }
+}
+
+@media (min-width: 80rem) {
   .nav__links {
     display: flex;
   }
