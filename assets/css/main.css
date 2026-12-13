@@ -502,7 +502,7 @@ button { font: inherit; color: inherit; }
 .field__hint { font-size: 15px; color: var(--muted); }
 .field__error { font-size: 15px; color: #ff9b8a; }
 .field__error:empty { display: none; }
-.form input:not([type="checkbox"]):not([type="hidden"]), .form select, .form textarea {
+.form input:not([type="checkbox"]):not([type="radio"]):not([type="hidden"]), .form select, .form textarea {
   width: 100%; min-height: 50px;
   padding: 12px 14px;
   font: 16px/1.5 var(--sans); color: var(--text);
@@ -777,3 +777,17 @@ button { font: inherit; color: inherit; }
 .principles span span.confirm-tag { color: var(--note-light); }
 @media (max-width: 700px) { .split__title { font-size: 30px; } }
 @media (max-width: 700px) { .profile__photo { max-width: 180px; } }
+
+/* contact: radio groups */
+.choice { border: 0; margin: 0; padding: 0; min-width: 0; display: flex; flex-direction: column; gap: 8px; }
+.choice legend { padding: 0; margin-bottom: 8px; }
+.choice__list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.choice__item {
+  display: flex; align-items: center; gap: 12px; min-height: 48px; padding: 10px 14px;
+  border: 1px solid var(--line-strong); border-radius: 4px; cursor: pointer; font-size: 16px;
+  transition: border-color .15s, background-color .15s;
+}
+.choice__item:hover { border-color: var(--muted); }
+.choice__item:has(input:checked) { border-color: var(--em); background: rgba(52, 211, 153, .08); }
+.choice__item input { width: 18px; height: 18px; margin: 0; accent-color: var(--em); flex: none; }
+@media (max-width: 700px) { .choice__list { grid-template-columns: minmax(0, 1fr); } }
