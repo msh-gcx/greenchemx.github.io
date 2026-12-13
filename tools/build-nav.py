@@ -141,7 +141,7 @@ def build(page):
     h += '        <li><a class="nav__link" href="about.html"%s>About</a></li>\n' % about
     if HAS_CASES:
         h += '        <li><a class="nav__link" href="case-studies.html"%s>Case Studies</a></li>\n' % cs
-    h += '        <li><a class="nav__link" href="insights.html"%s>Insights</a></li>\n' % ins
+    h += '        <li><a class="nav__link" href="insights.html"%s>Market Insight</a></li>\n' % ins
     h += '        <li><a class="nav__link" href="https://data.greenchemx.com/">Database</a></li>\n'
     h += '      </ul>\n\n'
     h += '      <div class="nav__actions">\n'
@@ -188,7 +188,7 @@ def build(page):
     d += '    <a class="mobile-nav__link" href="about.html"%s>About</a>\n' % about
     if HAS_CASES:
         d += '    <a class="mobile-nav__link" href="case-studies.html"%s>Case Studies</a>\n' % cs
-    d += '    <a class="mobile-nav__link" href="insights.html"%s>Insights</a>\n' % ins
+    d += '    <a class="mobile-nav__link" href="insights.html"%s>Market Insight</a>\n' % ins
     d += '    <a class="mobile-nav__link" href="https://data.greenchemx.com/">Database</a>\n'
     d += '  </nav>\n\n'
     d += '  <a class="btn btn--primary btn--lg" href="contact.html">Start a conversation</a>\n'
