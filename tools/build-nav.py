@@ -56,9 +56,61 @@ def dropdown(page, key, href, label, rows):
     return s
 
 
+# Resources dropdown: (href, title, description, indent level, only-with-case-studies)
+RESOURCES = [
+    ("case-studies.html",            "Case Studies",                   "Investigations written up in full", 0, True),
+    ("insights.html",                "Market Insight",                 "Materials and chemicals markets",   0, False),
+    ("news.html",                    "Daily News",                     "Short summaries, each weekday",     0, False),
+    ("technical-notes.html",         "Technical Notes",                "Two series of notes",               0, False),
+    ("library-notes.html",           "Library Notes",                  "Concepts from reference books",     1, False),
+    ("technology-developments.html", "Latest Technology Developments", "Weekly publications and patents",   1, False),
+]
+
+
+def section(page):
+    """The Resources entry a page belongs to (index or item page), or None."""
+    if page.startswith("case-stud"):
+        return "case-studies.html"
+    if page == "insights.html" or page.startswith("insight-"):
+        return "insights.html"
+    if page == "news.html" or page.startswith("news-"):
+        return "news.html"
+    if page.startswith("library-note"):
+        return "library-notes.html"
+    if page == "technology-developments.html" or page.startswith("tech-developments-"):
+        return "technology-developments.html"
+    if page == "technical-notes.html":
+        return "technical-notes.html"
+    return None
+
+
+def res_cur(page, href):
+    sec = section(page)
+    if page == href:
+        return ' aria-current="page"'
+    if sec == href or (href == "technical-notes.html" and sec in ("library-notes.html", "technology-developments.html")):
+        return ' aria-current="true"'
+    return ""
+
+
+def resources_menu(page):
+    open_cls = " is-current" if section(page) else ""
+    s  = '        <li class="nav__item nav__item--sub">\n'
+    s += ('          <button class="nav__link nav__sub-toggle nav__sub-toggle--label%s" type="button" aria-expanded="false" '
+          'aria-controls="menu-resources">Resources %s</button>\n' % (open_cls, CHEV))
+    s += '          <ul class="nav__menu nav__menu--resources" id="menu-resources" hidden>\n'
+    for href, t, d, lvl, cond in RESOURCES:
+        if cond and not HAS_CASES:
+            continue
+        cls = ' class="nav__menu-sub"' if lvl else ""
+        s += '            <li%s><a href="%s"%s><b>%s</b><span>%s</span></a></li>\n' % (cls, href, res_cur(page, href), t, d)
+    s += ('            <li><a href="%s" target="_blank" rel="noopener"><b class="ext">Chemical Database%s</b>'
+          '<span>Free, searchable chemical data</span></a></li>\n' % (DB_URL, NEWTAB))
+    s += '          </ul>\n        </li>\n'
+    return s
+
+
 def header(page):
-    cs = ' aria-current="page"' if page.startswith("case-stud") else ""
-    ins = ' aria-current="page"' if page == "insights.html" or page.startswith("insight-") else ""
     h  = '<header class="site-header">\n'
     h += '  <div class="container">\n'
     h += '    <nav class="nav" aria-label="Main">\n'
@@ -67,11 +119,7 @@ def header(page):
     h += '        <li><a class="nav__link" href="index.html"%s>Home</a></li>\n' % cur(page, "index.html")
     h += dropdown(page, "industries", "industries.html", "Industries", INDUSTRIES)
     h += dropdown(page, "capabilities", "capabilities.html", "Capabilities", CAPABILITIES)
-    if HAS_CASES:
-        h += '        <li><a class="nav__link" href="case-studies.html"%s>Case Studies</a></li>\n' % cs
-    h += '        <li><a class="nav__link" href="insights.html"%s>Market Insight</a></li>\n' % ins
-    h += ('        <li><a class="nav__link ext" href="%s" target="_blank" rel="noopener">Chemical Database%s</a></li>\n'
-          % (DB_URL, NEWTAB))
+    h += resources_menu(page)
     h += '        <li><a class="nav__link" href="about.html"%s>About</a></li>\n' % cur(page, "about.html")
     h += '      </ul>\n'
     h += '      <div class="nav__actions">\n'
@@ -105,11 +153,18 @@ def header(page):
             d += '          <li><a href="%s">%s</a></li>\n' % (h2, t)
         d += '        </ul>\n'
         d += '      </li>\n'
-    if HAS_CASES:
-        d += '      <li><a class="mobile-nav__link" href="case-studies.html"%s>Case Studies</a></li>\n' % cs
-    d += '      <li><a class="mobile-nav__link" href="insights.html"%s>Market Insight</a></li>\n' % ins
-    d += ('      <li><a class="mobile-nav__link ext" href="%s" target="_blank" rel="noopener">Chemical Database%s</a></li>\n'
+    d += '      <li>\n'
+    d += '        <p class="mobile-nav__link mobile-nav__label%s" id="mnav-resources">Resources</p>\n' % (" is-current" if section(page) else "")
+    d += '        <ul class="mobile-nav__sub" aria-labelledby="mnav-resources">\n'
+    for href, t, _, lvl, cond in RESOURCES:
+        if cond and not HAS_CASES:
+            continue
+        cls = ' class="mobile-nav__deep"' if lvl else ""
+        d += '          <li%s><a href="%s"%s>%s</a></li>\n' % (cls, href, res_cur(page, href), t)
+    d += ('          <li><a class="ext" href="%s" target="_blank" rel="noopener">Chemical Database%s</a></li>\n'
           % (DB_URL, NEWTAB))
+    d += '        </ul>\n'
+    d += '      </li>\n'
     d += '      <li><a class="mobile-nav__link" href="about.html"%s>About</a></li>\n' % cur(page, "about.html")
     d += '    </ul>\n'
     d += '    <a class="btn btn--primary btn--lg" href="contact.html">Start an enquiry</a>\n'
@@ -142,13 +197,20 @@ def footer():
     f += '        </ul>\n'
     f += '      </div>\n'
     f += '      <div class="footer__col">\n'
-    f += '        <h2>GreenChemX</h2>\n'
+    f += '        <h2>Resources</h2>\n'
     f += '        <ul>\n'
-    f += '          <li><a href="about.html">About</a></li>\n'
     if HAS_CASES:
         f += '          <li><a href="case-studies.html">Case Studies</a></li>\n'
     f += '          <li><a href="insights.html">Market Insight</a></li>\n'
+    f += '          <li><a href="news.html">Daily News</a></li>\n'
+    f += '          <li><a href="technical-notes.html">Technical Notes</a></li>\n'
     f += '          <li><a class="ext" href="%s" target="_blank" rel="noopener">Chemical Database%s</a></li>\n' % (DB_URL, NEWTAB)
+    f += '        </ul>\n'
+    f += '      </div>\n'
+    f += '      <div class="footer__col">\n'
+    f += '        <h2>GreenChemX</h2>\n'
+    f += '        <ul>\n'
+    f += '          <li><a href="about.html">About</a></li>\n'
     f += '          <li><a href="contact.html">Contact</a></li>\n'
     f += '        </ul>\n'
     f += '      </div>\n'
@@ -187,10 +249,12 @@ def fill_slots(s):
 HEAD_RE = re.compile(r'<header class="site-header".*?(?=<main id="main">)', re.S)
 FOOT_RE = re.compile(r'<footer class="site-footer".*?</footer>', re.S)
 
-pages = ["index.html", "industries.html", "capabilities.html",
-         "about.html", "insights.html", "contact.html"]
+pages = ["index.html", "industries.html", "capabilities.html", "about.html", "insights.html", "contact.html",
+         "news.html", "technical-notes.html", "library-notes.html", "technology-developments.html"]
+pages = [p for p in pages if os.path.exists(os.path.join(ROOT, p))]
 pages += sorted(os.path.basename(f) for f in glob.glob(os.path.join(ROOT, "case-stud*.html")))
-pages += sorted(os.path.basename(f) for f in glob.glob(os.path.join(ROOT, "insight-*.html")))
+for pat in ("insight-*.html", "news-*.html", "library-note-*.html", "tech-developments-*.html"):
+    pages += sorted(os.path.basename(f) for f in glob.glob(os.path.join(ROOT, pat)))
 
 for p in pages:
     path = os.path.join(ROOT, p)
