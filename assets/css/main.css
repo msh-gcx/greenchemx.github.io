@@ -430,7 +430,7 @@ button { font: inherit; color: inherit; }
   border-left: 3px solid var(--note-dark); background: var(--ink-2); color: var(--muted); font-size: 16px;
 }
 .dossier__grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px 48px; margin-top: 48px; }
-.dossier__grid--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.dossier__grid--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); grid-column: 1 / -1; margin-top: 56px; }
 .dossier__block h3 {
   font: 600 13px/1.3 var(--sans); letter-spacing: .14em; text-transform: uppercase;
   color: var(--faint); padding-bottom: 12px; border-bottom: 1px solid var(--line-strong);
@@ -756,7 +756,7 @@ button { font: inherit; color: inherit; }
 .index-list--compact span { font-size: 16px; }
 .close-band--home .container { padding-top: 72px; padding-bottom: 72px; }
 .close-band--home h2 { font-size: 44px; }
-@media (min-width: 701px) { .confirm-tag { white-space: nowrap; } }
+.confirm-tag { display: inline-block; max-width: 100%; line-height: 1.35; padding: 0 6px; }
 @media (max-width: 1100px) {
   .side-index { grid-template-columns: minmax(0, 1fr); gap: 32px; }
   .index-list--compact a { grid-template-columns: 220px minmax(0, 1fr) auto; }
@@ -769,4 +769,7 @@ button { font: inherit; color: inherit; }
   .section--home { padding: 64px 0; }
   .section--home .sec-head h2, .side-index__head h2, .close-band--home h2 { font-size: 32px; }
   .hero { padding: 48px 0 56px; }
+}
+@media (min-width: 701px) {
+  .dossier__grid--3 .dossier__block h3 { min-height: 47px; display: flex; align-items: flex-end; }
 }
