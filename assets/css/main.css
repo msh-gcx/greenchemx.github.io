@@ -590,10 +590,15 @@ button { font: inherit; color: inherit; }
 .cs-figure figcaption { margin-top: 14px; font-size: 15px; line-height: 1.6; color: var(--muted); }
 .cs-figure figcaption strong { color: var(--text); }
 
-.sources { padding-left: 1.6em !important; font-size: 15px; line-height: 1.6; color: var(--muted); }
+/* Sources are numbered with a page-wide counter: the publisher may emit one
+   <ol class="sources"> per entry, which would otherwise restart at 1 each time. */
+.prose { counter-reset: src; }
+.sources { list-style: none; padding-left: 2.2em !important; font-size: 15px; line-height: 1.6; color: var(--muted); }
+.sources li { position: relative; counter-increment: src; }
+.sources li::before { content: counter(src) "."; position: absolute; left: -2.2em; width: 1.8em; text-align: right; color: var(--faint); font-variant-numeric: tabular-nums; }
+.sources + .sources { margin-top: .5em; }
 .sources li { overflow-wrap: anywhere; scroll-margin-top: calc(var(--head-h) + 24px); }
 .sources li:target { color: var(--text); }
-.sources li::marker { color: var(--faint); }
 
 .cs-cta {
   max-width: 720px; margin: 72px auto 0;
@@ -793,3 +798,4 @@ button { font: inherit; color: inherit; }
 @media (max-width: 700px) { .choice__list { grid-template-columns: minmax(0, 1fr); } }
 .sec-head--list { display: block; margin-bottom: 28px; }
 .sec-head--list h2 { font-size: 32px; }
+@media (max-width: 900px) { .breadcrumbs li:nth-child(3) { display: none; } }
