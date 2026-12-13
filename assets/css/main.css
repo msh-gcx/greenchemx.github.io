@@ -424,7 +424,7 @@ button { font: inherit; color: inherit; }
 .dossier__side .eyebrow { display: block; }
 .dossier__num { display: block; font: 400 64px/1 var(--serif); color: var(--line-strong); margin-bottom: 14px; }
 .dossier__main h2 { font-size: 42px; line-height: 1.12; max-width: 22ch; }
-.dossier__main > p { margin-top: 24px; font-size: 18px; max-width: 66ch; }
+.dossier__main > p, .dossier__lead > p { margin-top: 24px; font-size: 18px; max-width: 66ch; }
 .dossier__note {
   margin-top: 24px; padding: 16px 20px; max-width: 66ch;
   border-left: 3px solid var(--note-dark); background: var(--ink-2); color: var(--muted); font-size: 16px;
@@ -715,7 +715,7 @@ button { font: inherit; color: inherit; }
   .index-list a { padding: 18px 0; }
   .dossier__grid, .dossier__grid--3, .principles, .field-row { grid-template-columns: minmax(0, 1fr); }
   .dossier__grid { gap: 36px; margin-top: 36px; }
-  .dossier__main > p { font-size: 17px; }
+  .dossier__main > p, .dossier__lead > p { font-size: 17px; }
   .standards div { grid-template-columns: minmax(0, 1fr); gap: 2px; }
   .profile h2 { font-size: 36px; }
   .profile__facts div { grid-template-columns: minmax(0, 1fr); gap: 2px; }
