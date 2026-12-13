@@ -457,6 +457,25 @@ p {
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
 }
 
+/* Fixed column counts rather than auto-fit: six items in an auto-fit grid can
+   wrap 4-then-2, which reads lopsided. Used for the homepage industries
+   teaser, where the count is always six. */
+.grid--sectors {
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+}
+
+@media (min-width: 40rem) {
+  .grid--sectors {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 64rem) {
+  .grid--sectors {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
 .stack {
   display: grid;
   gap: var(--sp-4);
@@ -1403,6 +1422,42 @@ body.nav-open {
   background: var(--accent);
 }
 
+/* Compact variant for homepage teaser grids: one line of copy, not a detail
+   card's worth. Tighter padding and a smaller icon so six of these read as a
+   scannable index, not six more full cards. */
+.card--compact {
+  padding: var(--sp-5);
+  gap: var(--sp-2);
+}
+
+.card--compact .card__icon {
+  width: 1.75rem;
+  height: 1.75rem;
+  margin-bottom: 0;
+}
+
+.card--compact h3 {
+  font-size: 1.0625rem;
+}
+
+.card--compact p {
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+/* Sector-tinted variant: same card, coloured per industry via the --sector
+   custom property set inline on each article (matches .industry and the
+   mega-menu). Used for the condensed homepage teaser so six sectors read as
+   six sectors, not six identical grey tiles. */
+.card--sector .card__icon {
+  color: var(--sector, var(--accent));
+}
+
+.card--sector .card__index,
+.card--sector:hover .card__index {
+  color: var(--sector, var(--accent));
+}
+
 /* Full-card click target without nesting interactive elements. */
 .stretched::after {
   content: '';
@@ -2036,6 +2091,13 @@ legend {
   display: grid;
   gap: var(--sp-6);
   align-items: center;
+}
+
+/* Mirrors .section--tight. Used on the homepage, whose closing CTA sits
+   directly under a short capability row rather than a full page of content —
+   the generous default rhythm reads as excess air there, not breathing room. */
+.cta-band--tight .cta-band__inner {
+  padding-block: calc(var(--section-y) * 0.6);
 }
 
 @media (min-width: 62rem) {

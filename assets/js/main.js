@@ -609,7 +609,9 @@
     var form = document.querySelector('[data-validate]');
     if (!form) return;
 
-    var status = form.querySelector('.form__status');
+    var sentEl = form.querySelector('[data-status="sent"]');
+    var failedEl = form.querySelector('[data-status="failed"]');
+    var submitBtn = form.querySelector('[type="submit"]');
 
     function fieldOf(input) {
       return input.closest('.field');
@@ -683,14 +685,34 @@
         return;
       }
 
-      // No backend is wired up: this confirms locally and hands off to email.
-      if (status) {
-        status.classList.add('is-visible');
-        status.focus();
+      // Deliver through Web3Forms (form action). Multiple "need" boxes are joined into one field.
+      var data = new FormData(form);
+      var needs = data.getAll('need');
+      data.delete('need');
+      if (needs.length) data.append('need', needs.join(', '));
+
+      function show(el) {
+        [sentEl, failedEl].forEach(function (s) { if (s) s.classList.remove('is-visible'); });
+        if (el) { el.classList.add('is-visible'); el.focus(); }
       }
-      form.querySelectorAll('input, textarea, select, button').forEach(function (el) {
-        el.disabled = true;
-      });
+
+      if (submitBtn) { submitBtn.disabled = true; submitBtn.setAttribute('aria-busy', 'true'); }
+
+      fetch(form.action, { method: 'POST', body: data, headers: { Accept: 'application/json' } })
+        .then(function (res) { return res.json().then(function (j) { return res.ok && j.success; }); })
+        .catch(function () { return false; })
+        .then(function (ok) {
+          if (submitBtn) submitBtn.removeAttribute('aria-busy');
+          if (ok) {
+            show(sentEl);
+            form.querySelectorAll('input, textarea, select, button').forEach(function (el) {
+              el.disabled = true;
+            });
+          } else {
+            show(failedEl);
+            if (submitBtn) submitBtn.disabled = false;
+          }
+        });
     });
   }
 

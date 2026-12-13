@@ -8,9 +8,11 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 I = {
  "failure": '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/><path d="M7.5 10.5h6M10.5 7.5v6" stroke-opacity=".5"/></svg>',
- "formulation": '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="7" r="2.4"/><circle cx="18" cy="7" r="2.4"/><circle cx="12" cy="17.5" r="2.4"/><path d="M8.2 8.3 10.5 15.4M15.8 8.3 13.5 15.4M8.4 7h7.2"/></svg>',
  "scaleup": '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19h4v-7H4zM10 19h4V8h-4zM16 19h4V4h-4z"/><path d="M2 21.5h20" stroke-opacity=".5"/></svg>',
- "reliability": '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5 20.5 6v6.5c0 4.9-3.4 8.3-8.5 9.6-5.1-1.3-8.5-4.7-8.5-9.6V6z"/><path d="m8.6 12 2.4 2.4 4.4-4.6"/></svg>',
+ # Hexagon = crystal/microstructure; magnifying glass overlapping it = characterization
+ # (examining a material's structure closely), distinct from "failure"'s plain
+ # magnifying glass + crosshair.
+ "characterization": '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5 18 7v7l-6 3.5-6-3.5V7z" stroke-opacity=".55"/><circle cx="10.5" cy="10.5" r="4"/><path d="m13.5 13.5 4.5 4.5"/></svg>',
  "models": '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3.5" width="18" height="5" rx="1.4"/><rect x="3" y="11" width="18" height="5" rx="1.4"/><path d="M6.5 19.5h11"/></svg>',
  "faq": '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.2"/><path d="M9.6 9.4a2.5 2.5 0 1 1 3.4 2.3c-.7.3-1 .9-1 1.7"/><path d="M12 17h.01"/></svg>',
  "terms": '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2.5h8l4.5 4.5v14.5H6z"/><path d="M14 2.5V7h4.5" stroke-opacity=".6"/><path d="M9 12h6M9 16h6" stroke-opacity=".6"/></svg>',
@@ -23,10 +25,9 @@ I = {
 }
 
 CAPS = [
-    ("capabilities.html#failure-analysis", "failure", "Failure &amp; root-cause analysis", "Find the mechanism, then prove it"),
-    ("capabilities.html#formulation",      "formulation", "Formulation &amp; materials selection", "Fewer experiments, better ones"),
-    ("capabilities.html#scale-up",         "scaleup", "Process &amp; scale-up engineering", "Close the bench-to-plant gap"),
-    ("capabilities.html#reliability",      "reliability", "Reliability &amp; qualification", "Tests that predict something real"),
+    ("capabilities.html#failure-analysis",  "failure",          "Failure &amp; root-cause analysis", "Find the mechanism, then prove it"),
+    ("capabilities.html#scale-up",          "scaleup",          "Process engineering &amp; scale-up", "Close the bench-to-plant gap"),
+    ("capabilities.html#characterization",  "characterization", "Advanced characterization &amp; materials testing", "Know what the material actually is"),
 ]
 
 ENGAGE = [
