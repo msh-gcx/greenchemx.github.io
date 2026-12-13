@@ -142,7 +142,7 @@ def build(page):
     if HAS_CASES:
         h += '        <li><a class="nav__link" href="case-studies.html"%s>Case Studies</a></li>\n' % cs
     h += '        <li><a class="nav__link" href="insights.html"%s>Market Insight</a></li>\n' % ins
-    h += '        <li><a class="nav__link" href="https://data.greenchemx.com/">Database</a></li>\n'
+    h += '        <li><a class="nav__link" href="https://data.greenchemx.com/">Chemical Database</a></li>\n'
     h += '      </ul>\n\n'
     h += '      <div class="nav__actions">\n'
     h += ('        <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Switch to dark theme">\n'
@@ -189,7 +189,7 @@ def build(page):
     if HAS_CASES:
         d += '    <a class="mobile-nav__link" href="case-studies.html"%s>Case Studies</a>\n' % cs
     d += '    <a class="mobile-nav__link" href="insights.html"%s>Market Insight</a>\n' % ins
-    d += '    <a class="mobile-nav__link" href="https://data.greenchemx.com/">Database</a>\n'
+    d += '    <a class="mobile-nav__link" href="https://data.greenchemx.com/">Chemical Database</a>\n'
     d += '  </nav>\n\n'
     d += '  <a class="btn btn--primary btn--lg" href="contact.html">Start a conversation</a>\n'
     d += '  <p class="mobile-nav__meta">A senior engineer replies within two working days.</p>\n'
