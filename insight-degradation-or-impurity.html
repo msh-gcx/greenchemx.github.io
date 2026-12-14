@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A new peak: contamination, by-product, degradation or analytical artefact? | GreenChemX</title>
+<meta name="description" content="How to tell a genuine impurity from a degradation product or an analytical artefact, with a diagnostic order.">
+<meta name="theme-color" content="#0b171d">
+<link rel="canonical" href="https://greenchemx.com/insight-degradation-or-impurity.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="GreenChemX">
+<meta property="og:title" content="A new peak: contamination, by-product, degradation or analytical artefact?">
+<meta property="og:description" content="How to tell a genuine impurity from a degradation product or an analytical artefact, with a diagnostic order.">
+<link rel="stylesheet" href="assets/css/main.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b171d'/%3E%3Cpath d='M16 6 26 12v12l-10 6-10-6V12z' fill='none' stroke='%2334d399' stroke-width='2'/%3E%3Ccircle cx='16' cy='18' r='3' fill='%2334d399'/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header">
+  <div class="container">
+    <nav class="nav" aria-label="Main">
+      <a class="brand" href="index.html"><svg class="brand__mark" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 3 28 10v14L16 31 4 24V10z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M16 3v10M28 10l-12 7M4 10l12 7M16 17v14" stroke="currentColor" stroke-width="1.1" stroke-opacity=".45"/><circle cx="16" cy="17" r="3.4" fill="currentColor"/></svg><span class="brand__name">GreenChem<em>X</em></span></a>
+      <ul class="nav__links">
+        <li><a class="nav__link" href="index.html">Home</a></li>
+        <li class="nav__item nav__item--sub">
+          <a class="nav__link" href="industries.html">Industries</a>
+          <button class="nav__sub-toggle" type="button" aria-expanded="false" aria-controls="menu-industries"><span class="sr-only">Show Industries pages</span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+          <ul class="nav__menu" id="menu-industries" hidden>
+            <li><a href="industries.html#batteries"><b>Batteries &amp; energy storage</b><span>Capacity fade, gas, coatings, safety</span></a></li>
+            <li><a href="industries.html#chemicals"><b>Specialty chemicals</b><span>Impurities, crystal form, stability</span></a></li>
+            <li><a href="industries.html#adhesives"><b>Adhesives, sealants &amp; coatings</b><span>Surfaces, cure, durability</span></a></li>
+            <li><a href="industries.html#composites"><b>Composites</b><span>Porosity, cure, joints</span></a></li>
+          </ul>
+        </li>
+        <li class="nav__item nav__item--sub">
+          <a class="nav__link" href="capabilities.html">Capabilities</a>
+          <button class="nav__sub-toggle" type="button" aria-expanded="false" aria-controls="menu-capabilities"><span class="sr-only">Show Capabilities pages</span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+          <ul class="nav__menu" id="menu-capabilities" hidden>
+            <li><a href="capabilities.html#root-cause"><b>Root-cause analysis</b><span>Identify possible mechanisms, then test them</span></a></li>
+            <li><a href="capabilities.html#characterisation"><b>Materials characterisation &amp; testing</b><span>Identify the material and assess how it may age</span></a></li>
+            <li><a href="capabilities.html#ip-support"><b>IP support &amp; expert witness</b><span>Technical evidence for patents and disputes</span></a></li>
+          </ul>
+        </li>
+        <li class="nav__item nav__item--sub">
+          <button class="nav__link nav__sub-toggle nav__sub-toggle--label is-current" type="button" aria-expanded="false" aria-controls="menu-resources">Resources <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+          <ul class="nav__menu nav__menu--resources" id="menu-resources" hidden>
+            <li><a href="case-studies.html"><b>Case Studies</b><span>Investigations written up in full</span></a></li>
+            <li><a href="insights.html" aria-current="true"><b>Market Insight</b><span>Materials and chemicals markets</span></a></li>
+            <li><a href="news.html"><b>Daily News</b><span>Short summaries, each weekday</span></a></li>
+            <li><a href="technical-notes.html"><b>Technical Notes</b><span>Two series of notes</span></a></li>
+            <li class="nav__menu-sub"><a href="library-notes.html"><b>Library Notes</b><span>Concepts from reference books</span></a></li>
+            <li class="nav__menu-sub"><a href="technology-developments.html"><b>Latest Technology Developments</b><span>Weekly publications and patents</span></a></li>
+            <li><a href="https://data.greenchemx.com/" target="_blank" rel="noopener"><b class="ext">Chemical Database<span class="sr-only"> (opens in a new tab)</span></b><span>Free, searchable chemical data</span></a></li>
+          </ul>
+        </li>
+        <li><a class="nav__link" href="about.html">About</a></li>
+      </ul>
+      <div class="nav__actions">
+        <a class="btn btn--primary nav__cta" href="contact.html">Start an enquiry</a>
+        <button class="nav__toggle" type="button" data-nav-open aria-expanded="false" aria-controls="mobile-nav"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>Menu</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<div class="drawer-backdrop" hidden></div>
+<div class="mobile-nav" id="mobile-nav" role="dialog" aria-modal="true" aria-label="Menu" hidden>
+  <div class="mobile-nav__head">
+    <a class="brand" href="index.html"><svg class="brand__mark" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 3 28 10v14L16 31 4 24V10z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M16 3v10M28 10l-12 7M4 10l12 7M16 17v14" stroke="currentColor" stroke-width="1.1" stroke-opacity=".45"/><circle cx="16" cy="17" r="3.4" fill="currentColor"/></svg><span class="brand__name">GreenChem<em>X</em></span></a>
+    <button class="mobile-nav__close" type="button" data-nav-close><span class="sr-only">Close menu</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+  </div>
+  <nav class="mobile-nav__body" aria-label="Mobile">
+    <ul class="mobile-nav__list">
+      <li><a class="mobile-nav__link" href="index.html">Home</a></li>
+      <li>
+        <a class="mobile-nav__link" href="industries.html">Industries</a>
+        <ul class="mobile-nav__sub">
+          <li><a href="industries.html#batteries">Batteries &amp; energy storage</a></li>
+          <li><a href="industries.html#chemicals">Specialty chemicals</a></li>
+          <li><a href="industries.html#adhesives">Adhesives, sealants &amp; coatings</a></li>
+          <li><a href="industries.html#composites">Composites</a></li>
+        </ul>
+      </li>
+      <li>
+        <a class="mobile-nav__link" href="capabilities.html">Capabilities</a>
+        <ul class="mobile-nav__sub">
+          <li><a href="capabilities.html#root-cause">Root-cause analysis</a></li>
+          <li><a href="capabilities.html#characterisation">Materials characterisation &amp; testing</a></li>
+          <li><a href="capabilities.html#ip-support">IP support &amp; expert witness</a></li>
+        </ul>
+      </li>
+      <li>
+        <p class="mobile-nav__link mobile-nav__label is-current" id="mnav-resources">Resources</p>
+        <ul class="mobile-nav__sub" aria-labelledby="mnav-resources">
+          <li><a href="case-studies.html">Case Studies</a></li>
+          <li><a href="insights.html" aria-current="true">Market Insight</a></li>
+          <li><a href="news.html">Daily News</a></li>
+          <li><a href="technical-notes.html">Technical Notes</a></li>
+          <li class="mobile-nav__deep"><a href="library-notes.html">Library Notes</a></li>
+          <li class="mobile-nav__deep"><a href="technology-developments.html">Latest Technology Developments</a></li>
+          <li><a class="ext" href="https://data.greenchemx.com/" target="_blank" rel="noopener">Chemical Database<span class="sr-only"> (opens in a new tab)</span></a></li>
+        </ul>
+      </li>
+      <li><a class="mobile-nav__link" href="about.html">About</a></li>
+    </ul>
+    <a class="btn btn--primary btn--lg" href="contact.html">Start an enquiry</a>
+  </nav>
+</div>
+
+<main id="main">
+
+  <div class="page-head">
+    <div class="container">
+      <ol class="breadcrumbs">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="insights.html">Market Insight</a></li>
+        <li>A new peak: contamination, by-product, degradation or analytical artefact?</li>
+      </ol>
+      <h1>A new peak: contamination, by-product, degradation or analytical artefact?</h1>
+      <p class="lede">How to tell a genuine impurity from a degradation product or an analytical artefact, with a diagnostic order.</p>
+      <p class="article__meta mt-6">Chemicals &#183; Dec 2026 &#183; 9 min read</p>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container">
+      <article class="prose">
+<p>A new peak is an analytical finding. [<a class="link" href="#src-6">[6]</a>](https://pmc.ncbi.nlm.nih.gov/articles/PMC10198433/) It does not tell you where it formed. [<a class="link" href="#src-2">[2]</a>](https://www.ema.europa.eu/en/scientific-guidelines/ich-q3a-r2-impurities-new-drug-substances)[<a class="link" href="#src-6">[6]</a>](https://pmc.ncbi.nlm.nih.gov/articles/PMC10198433/)</p>
+<h3>The problem as a manufacturer meets it</h3>
+<p>Suppose a batch shows a peak nobody has seen before, and the pressure is to name it and move on.</p>
+<p>Identify the compound and investigate its origin separately. [<a class="link" href="#src-2">[2]</a>](https://www.ema.europa.eu/en/scientific-guidelines/ich-q3a-r2-impurities-new-drug-substances)[<a class="link" href="#src-6">[6]</a>](https://pmc.ncbi.nlm.nih.gov/articles/PMC10198433/) A compound can reach the product in several ways. [<a class="link" href="#src-1">[1]</a>](https://eur-lex.europa.eu/eli/reg/2013/283/oj/eng)[<a class="link" href="#src-2">[2]</a>](https://www.ema.europa.eu/en/scientific-guidelines/ich-q3a-r2-impurities-new-drug-substances) It can arrive with a feedstock. [<a class="link" href="#src-1">[1]</a>](https://eur-lex.europa.eu/eli/reg/2013/283/oj/eng) It can form in a side reaction. [<a class="link" href="#src-1">[1]</a>](https://eur-lex.europa.eu/eli/reg/2013/283/oj/eng) It can remain as unconverted starting material or intermediate. [<a class="link" href="#src-1">[1]</a>](https://eur-lex.europa.eu/eli/reg/2013/283/oj/eng) It can also form as a degradation product, during production or during storage. [<a class="link" href="#src-2">[2]</a>](https://www.ema.europa.eu/en/scientific-guidelines/ich-q3a-r2-impurities-new-drug-substances)</p>
+<p>There is a further route to consider. [<a class="link" href="#src-5">[5]</a>](https://www.fda.gov/media/158416/download) The compound may not be in the material at all. [<a class="link" href="#src-5">[5]</a>](https://www.fda.gov/media/158416/download) Test whether sample preparation introduced the peak. [<a class="link" href="#src-5">[5]</a>](https://www.fda.gov/media/158416/download)</p>
+<p>Treat each route as a separate hypothesis until evidence rules it out. [<a class="link" href="#src-2">[2]</a>](https://www.ema.europa.eu/en/scientific-guidelines/ich-q3a-r2-impurities-new-drug-substances)[<a class="link" href="#src-5">[5]</a>](https://www.fda.gov/media/158416/download)</p>
+<h3>What the evidence says</h3>
+<p>The guidance below comes from pharmaceuticals and crop protection. [<a class="link" href="#src-1">[1]</a>](https://eur-lex.europa.eu/eli/reg/2013/283/oj/eng)[<a class="link" href="#src-2">[2]</a>](https://www.ema.europa.eu/en/scientific-guidelines/ich-q3a-r2-impurities-new-drug-substances)[<a class="link" href="#src-3">[3]</a>](https://database.ich.org/sites/default/files/Q1A%28R2%29%20Guideline.pdf)[<a class="link" href="#src-5">[5]</a>](https://www.fda.gov/media/158416/download) Here its logic is applied as an investigative framework for specialty chemicals. It is not presented as a requirement for every specialty chemical. Test conditions and sample handling must reflect the chemistry and process actually run. [<a class="link" href="#src-1">[1]</a>](https://eur-lex.europa.eu/eli/reg/2013/283/oj/eng)[<a class="link" href="#src-2">[2]</a>](https://www.ema.europa.eu/en/scientific-guidelines/ich-q3a-r2-impurities-new-drug-substances)[<a class="link" href="#src-3">[3]</a>](https://database.ich.org/sites/default/files/Q1A%28R2%29%20Guideline.pdf)</p>
+<p><strong>Origin needs its own evidence.</strong> [<a class="link" href="#src-2">[2]</a>](https://www.ema.europa.eu/en/scientific-guidelines/ich-q3a-r2-impurities-new-drug-substances) Impurity assessment draws on the reaction chemistry and on the materials used in synthesis and purification. [<a class="link" href="#src-2">[2]</a>](https://www.ema.europa.eu/en/scientific-guidelines/ich-q3a-r2-impurities-new-drug-substances) It also combines laboratory studies, batches from the intended commercial process and stability findings. [<a class="link" href="#src-2">[2]</a>](https://www.ema.europa.eu/en/scientific-guidelines/ich-q3a-r2-impurities-new-drug-substances) That mix separates what is plausible from what has been observed. [<a class="link" href="#src-2">[2]</a>](https://www.ema.europa.eu/en/scientific-guidelines/ich-q3a-r2-impurities-new-drug-substances)</p>
+<p><strong>Routine production is the baseline.</strong> [<a class="link" href="#src-1">[1]</a>](https://eur-lex.europa.eu/eli/reg/2013/283/oj/eng) Regulators of crop protection actives expect a description of each manufacturing route, including the purity of starting materials. [<a class="link" href="#src-1">[1]</a>](https://eur-lex.europa.eu/eli/reg/2013/283/oj/eng) They also expect impurity profiles from representative industrial batches. [<a class="link" href="#src-1">[1]</a>](https://eur-lex.europa.eu/eli/reg/2013/283/oj/eng) Those profiles give you something to compare an affected batch against. [<a class="link" href="#src-1">[1]</a>](https://eur-lex.europa.eu/eli/reg/2013/283/oj/eng)</p>
+<p><strong>Stress testing shows what can form.</strong> [<a class="link" href="#src-4">[4]</a>](https://pmc.ncbi.nlm.nih.gov/articles/PMC5761119/) Forced degradation produces candidate breakdown products. [<a class="link" href="#src-4">[4]</a>](https://pmc.ncbi.nlm.nih.gov/articles/PMC5761119/) These support structural work and method development. [<a class="link" href="#src-4">[4]</a>](https://pmc.ncbi.nlm.nih.gov/articles/PMC5761119/) Stress testing also checks whether the method can tell those products from the parent compound. [<a class="link" href="#src-3">[3]</a>](https://database.ich.org/sites/default/files/Q1A%28R2%29%20Guideline.pdf) The stress should suit the material. [<a class="link" href="#src-3">[3]</a>](https://database.ich.org/sites/default/files/Q1A%28R2%29%20Guideline.pdf) Heat, moisture, oxidation, light and hydrolysis are the usual candidates. [<a class="link" href="#src-3">[3]</a>](https://database.ich.org/sites/default/files/Q1A%28R2%29%20Guideline.pdf)</p>
+<p><strong>Too much stress misleads.</strong> [<a class="link" href="#src-4">[4]</a>](https://pmc.ncbi.nlm.nih.gov/articles/PMC5761119/) Harsh conditions can create secondary products. [<a class="link" href="#src-4">[4]</a>](https://pmc.ncbi.nlm.nih.gov/articles/PMC5761119/) These cloud the picture of the original route. [<a class="link" href="#src-4">[4]</a>](https://pmc.ncbi.nlm.nih.gov/articles/PMC5761119/) Comparing against real stability samples shows which stress-generated products matter for material in storage. [<a class="link" href="#src-4">[4]</a>](https://pmc.ncbi.nlm.nih.gov/articles/PMC5761119/)</p>
+<p><strong>Packaging matters.</strong> [<a class="link" href="#src-3">[3]</a>](https://database.ich.org/sites/default/files/Q1A%28R2%29%20Guideline.pdf) Formal stability work uses packaging that represents the intended container system. [<a class="link" href="#src-3">[3]</a>](https://database.ich.org/sites/default/files/Q1A%28R2%29%20Guideline.pdf) That gives a fair basis for judging change in storage. [<a class="link" href="#src-3">[3]</a>](https://database.ich.org/sites/default/files/Q1A%28R2%29%20Guideline.pdf)</p>
+<p><strong>The laboratory comes first.</strong> [<a class="link" href="#src-5">[5]</a>](https://www.fda.gov/media/158416/download) The FDA advises starting the laboratory assessment while the original preparations still exist. [<a class="link" href="#src-5">[5]</a>](https://www.fda.gov/media/158416/download) That lets you test specific explanations against the material that gave the result. [<a class="link" href="#src-5">[5]</a>](https://www.fda.gov/media/158416/download) Reinjecting the original solution and making a fresh preparation answer different questions. [<a class="link" href="#src-5">[5]</a>](https://www.fda.gov/media/158416/download) Use reinjection to investigate instrument performance and a fresh preparation to investigate sample handling. [<a class="link" href="#src-5">[5]</a>](https://www.fda.gov/media/158416/download) Neither test isolates a single cause.</p>
+<p><strong>A passing retest alone does not explain the original result.</strong> [<a class="link" href="#src-5">[5]</a>](https://www.fda.gov/media/158416/download) If the laboratory review does not resolve the cause, the investigation moves to manufacturing. [<a class="link" href="#src-5">[5]</a>](https://www.fda.gov/media/158416/download) It can extend to other batches. [<a class="link" href="#src-5">[5]</a>](https://www.fda.gov/media/158416/download)</p>
+<p><strong>Identity is a separate question.</strong> [<a class="link" href="#src-6">[6]</a>](https://pmc.ncbi.nlm.nih.gov/articles/PMC10198433/) Accurate mass and isotope pattern constrain the elemental formula. [<a class="link" href="#src-6">[6]</a>](https://pmc.ncbi.nlm.nih.gov/articles/PMC10198433/) They do not fix the structure. [<a class="link" href="#src-6">[6]</a>](https://pmc.ncbi.nlm.nih.gov/articles/PMC10198433/) Fragmentation spectra and retention behaviour add complementary evidence. [<a class="link" href="#src-6">[6]</a>](https://pmc.ncbi.nlm.nih.gov/articles/PMC10198433/) An authentic reference standard gives the strongest confirmation. [<a class="link" href="#src-6">[6]</a>](https://pmc.ncbi.nlm.nih.gov/articles/PMC10198433/)</p>
+<h3>What to test first, and why</h3>
+<p>Begin with the laboratory. [<a class="link" href="#src-5">[5]</a>](https://www.fda.gov/media/158416/download) An early laboratory review can preserve the opportunity to examine the original preparations. [<a class="link" href="#src-5">[5]</a>](https://www.fda.gov/media/158416/download)</p>
+<ol><li><strong>Keep everything.</strong> Retain the original sample, the prepared solution and the injection records. [<a class="link" href="#src-5">[5]</a>](https://www.fda.gov/media/158416/download)</li><li><strong>Separate instrument from preparation.</strong> Reinject the original solution. [<a class="link" href="#src-5">[5]</a>](https://www.fda.gov/media/158416/download) Prepare a fresh portion from the same sample. [<a class="link" href="#src-5">[5]</a>](https://www.fda.gov/media/158416/download) Compare the two. [<a class="link" href="#src-5">[5]</a>](https://www.fda.gov/media/158416/download)</li><li><strong>Check what changes on standing.</strong> If the peak grows as a freshly prepared solution stands, investigate changes during sample handling, including possible degradation. [<a class="link" href="#src-5">[5]</a>](https://www.fda.gov/media/158416/download) Other explanations remain possible. [<a class="link" href="#src-5">[5]</a>](https://www.fda.gov/media/158416/download)</li><li><strong>Locate the first appearance.</strong> Compare retained raw-material lots, in-process samples and finished batches. [<a class="link" href="#src-1">[1]</a>](https://eur-lex.europa.eu/eli/reg/2013/283/oj/eng)[<a class="link" href="#src-2">[2]</a>](https://www.ema.europa.eu/en/scientific-guidelines/ich-q3a-r2-impurities-new-drug-substances) Use the impurity profiles of routine batches as the reference. [<a class="link" href="#src-1">[1]</a>](https://eur-lex.europa.eu/eli/reg/2013/283/oj/eng)[<a class="link" href="#src-2">[2]</a>](https://www.ema.europa.eu/en/scientific-guidelines/ich-q3a-r2-impurities-new-drug-substances)</li><li><strong>Check the method before trusting an absence.</strong> Check whether the method can detect the compound in the upstream sample. Stress testing helps assess whether a method separates breakdown products from the parent. [<a class="link" href="#src-3">[3]</a>](https://database.ich.org/sites/default/files/Q1A%28R2%29%20Guideline.pdf)</li><li><strong>Then stress the upstream material.</strong> Choose conditions that match the recorded exposure at the suspect step, and keep an unstressed control. [<a class="link" href="#src-3">[3]</a>](https://database.ich.org/sites/default/files/Q1A%28R2%29%20Guideline.pdf) Confirm the compound's identity and compare with the unstressed control before attributing its formation to the exposure. [<a class="link" href="#src-4">[4]</a>](https://pmc.ncbi.nlm.nih.gov/articles/PMC5761119/)[<a class="link" href="#src-6">[6]</a>](https://pmc.ncbi.nlm.nih.gov/articles/PMC10198433/) Representative storage or process samples are still needed to attribute the original finding to that exposure. [<a class="link" href="#src-4">[4]</a>](https://pmc.ncbi.nlm.nih.gov/articles/PMC5761119/)</li><li><strong>Keep identification honest.</strong> Use retention and fragmentation to judge whether peaks from different samples are the same compound. [<a class="link" href="#src-6">[6]</a>](https://pmc.ncbi.nlm.nih.gov/articles/PMC10198433/) Confirm with a reference standard where one exists. [<a class="link" href="#src-6">[6]</a>](https://pmc.ncbi.nlm.nih.gov/articles/PMC10198433/) If only a candidate structure is supported, label it tentative. [<a class="link" href="#src-6">[6]</a>](https://pmc.ncbi.nlm.nih.gov/articles/PMC10198433/)</li></ol>
+<p>For pharmaceutical results outside specification, the FDA advises extending an unresolved laboratory investigation to manufacturing. [<a class="link" href="#src-5">[5]</a>](https://www.fda.gov/media/158416/download) Use that order to narrow the field before stress studies or supplier audits are committed.</p>
+<h3>What remains open</h3>
+<p><strong>Guidance transfer.</strong> The cited guidance addresses pharmaceuticals and crop protection; its application to a particular specialty chemical needs judgement. [<a class="link" href="#src-1">[1]</a>](https://eur-lex.europa.eu/eli/reg/2013/283/oj/eng)[<a class="link" href="#src-2">[2]</a>](https://www.ema.europa.eu/en/scientific-guidelines/ich-q3a-r2-impurities-new-drug-substances)</p>
+<p><strong>Missing records.</strong> Attribution for a specific batch needs traceable feedstock and process samples, plus storage history and preparation records. [<a class="link" href="#src-1">[1]</a>](https://eur-lex.europa.eu/eli/reg/2013/283/oj/eng)[<a class="link" href="#src-5">[5]</a>](https://www.fda.gov/media/158416/download) Where these are missing, the honest report states which explanations remain open. [<a class="link" href="#src-1">[1]</a>](https://eur-lex.europa.eu/eli/reg/2013/283/oj/eng)[<a class="link" href="#src-5">[5]</a>](https://www.fda.gov/media/158416/download)</p>
+<p><strong>More than one route.</strong> Allow for the possibility that the compound forms by more than one mechanism. [<a class="link" href="#src-1">[1]</a>](https://eur-lex.europa.eu/eli/reg/2013/283/oj/eng)[<a class="link" href="#src-2">[2]</a>](https://www.ema.europa.eu/en/scientific-guidelines/ich-q3a-r2-impurities-new-drug-substances) A forced degradation match shows possibility, not proof. [<a class="link" href="#src-4">[4]</a>](https://pmc.ncbi.nlm.nih.gov/articles/PMC5761119/)</p>
+<p><strong>No reference standard.</strong> Without an authentic reference standard, report the evidence and the limits of the identification. [<a class="link" href="#src-6">[6]</a>](https://pmc.ncbi.nlm.nih.gov/articles/PMC10198433/)</p>
+<h3>Sources</h3>
+<ol class="sources"><li id="src-1">Commission Regulation (EU) No 283/2013, data requirements for plant protection active substances, EUR-Lex. <a class="link" href="<a class="link" href="https://eur-lex.europa.eu/eli/reg/2013/283/oj/eng&quot;" rel="noopener">https://eur-lex.europa.eu/eli/reg/2013/283/oj/eng"</a> rel="noopener"><a class="link" href="https://eur-lex.europa.eu/eli/reg/2013/283/oj/eng" rel="noopener">https://eur-lex.europa.eu/eli/reg/2013/283/oj/eng</a></a></li><li id="src-2">ICH Q3A(R2), Impurities in New Drug Substances, European Medicines Agency. <a class="link" href="<a class="link" href="https://www.ema.europa.eu/en/scientific-guidelines/ich-q3a-r2-impurities-new-drug-substances&quot;" rel="noopener">https://www.ema.europa.eu/en/scientific-guidelines/ich-q3a-r2-impurities-new-drug-substances"</a> rel="noopener"><a class="link" href="https://www.ema.europa.eu/en/scientific-guidelines/ich-q3a-r2-impurities-new-drug-substances" rel="noopener">https://www.ema.europa.eu/en/scientific-guidelines/ich-q3a-r2-impurities-new-drug-substances</a></a></li><li id="src-3">ICH Q1A(R2), Stability Testing of New Drug Substances and Products. <a class="link" href="<a class="link" href="https://database.ich.org/sites/default/files/Q1A%28R2%29%20Guideline.pdf&quot;" rel="noopener">https://database.ich.org/sites/default/files/Q1A%28R2%29%20Guideline.pdf"</a> rel="noopener"><a class="link" href="https://database.ich.org/sites/default/files/Q1A%28R2%29%20Guideline.pdf" rel="noopener">https://database.ich.org/sites/default/files/Q1A%28R2%29%20Guideline.pdf</a></a></li><li id="src-4">Blessy and colleagues, Development of forced degradation and stability indicating studies of drugs: a review. <a class="link" href="<a class="link" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5761119/&quot;" rel="noopener">https://pmc.ncbi.nlm.nih.gov/articles/PMC5761119/"</a> rel="noopener"><a class="link" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5761119/" rel="noopener">https://pmc.ncbi.nlm.nih.gov/articles/PMC5761119/</a></a></li><li id="src-5">US Food and Drug Administration, Investigating Out-of-Specification (OOS) Test Results for Pharmaceutical Production. <a class="link" href="<a class="link" href="https://www.fda.gov/media/158416/download&quot;" rel="noopener">https://www.fda.gov/media/158416/download"</a> rel="noopener"><a class="link" href="https://www.fda.gov/media/158416/download" rel="noopener">https://www.fda.gov/media/158416/download</a></a></li><li id="src-6">Demonstrating the Use of Non-targeted Analysis for Identification of Unknown Chemicals in Rapid Response Scenarios (open-access article). <a class="link" href="<a class="link" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10198433/&quot;" rel="noopener">https://pmc.ncbi.nlm.nih.gov/articles/PMC10198433/"</a> rel="noopener"><a class="link" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10198433/" rel="noopener">https://pmc.ncbi.nlm.nih.gov/articles/PMC10198433/</a></a></li></ol>
+      </article>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__about">
+        <a class="brand" href="index.html"><svg class="brand__mark" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 3 28 10v14L16 31 4 24V10z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M16 3v10M28 10l-12 7M4 10l12 7M16 17v14" stroke="currentColor" stroke-width="1.1" stroke-opacity=".45"/><circle cx="16" cy="17" r="3.4" fill="currentColor"/></svg><span class="brand__name">GreenChem<em>X</em></span></a>
+        <p>Materials engineering consultancy led by Majid Sharifi. Investigation, evidence and decisions on materials.</p>
+        <p><a class="link" href="mailto:info@greenchemx.com">info@greenchemx.com</a></p>
+      </div>
+      <div class="footer__col">
+        <h2>Capabilities</h2>
+        <ul>
+          <li><a href="capabilities.html#root-cause">Root-cause analysis</a></li>
+          <li><a href="capabilities.html#characterisation">Materials characterisation &amp; testing</a></li>
+          <li><a href="capabilities.html#ip-support">IP support &amp; expert witness</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h2>Industries</h2>
+        <ul>
+          <li><a href="industries.html#batteries">Batteries &amp; energy storage</a></li>
+          <li><a href="industries.html#chemicals">Specialty chemicals</a></li>
+          <li><a href="industries.html#adhesives">Adhesives, sealants &amp; coatings</a></li>
+          <li><a href="industries.html#composites">Composites</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h2>Resources</h2>
+        <ul>
+          <li><a href="case-studies.html">Case Studies</a></li>
+          <li><a href="insights.html">Market Insight</a></li>
+          <li><a href="news.html">Daily News</a></li>
+          <li><a href="technical-notes.html">Technical Notes</a></li>
+          <li><a class="ext" href="https://data.greenchemx.com/" target="_blank" rel="noopener">Chemical Database<span class="sr-only"> (opens in a new tab)</span></a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h2>GreenChemX</h2>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>&copy; <span data-year>2026</span> GreenChemX. All rights reserved.</span>
+      <span>Confidential enquiries. Mutual NDA available before any technical discussion. <span class="confirm-tag">CONFIRM: NDA</span></span>
+      <span>Privacy notice <span class="confirm-tag">CONFIRM: enquiry-data handling and privacy notice</span></span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

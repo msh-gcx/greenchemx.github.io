@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Design the investigation around competing hypotheses | GreenChemX</title>
+<meta name="description" content="How to design an analytical investigation around competing hypotheses so that it can rule explanations out.">
+<meta name="theme-color" content="#0b171d">
+<link rel="canonical" href="https://greenchemx.com/insight-falsifiable-analytical-campaign.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="GreenChemX">
+<meta property="og:title" content="Design the investigation around competing hypotheses">
+<meta property="og:description" content="How to design an analytical investigation around competing hypotheses so that it can rule explanations out.">
+<link rel="stylesheet" href="assets/css/main.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b171d'/%3E%3Cpath d='M16 6 26 12v12l-10 6-10-6V12z' fill='none' stroke='%2334d399' stroke-width='2'/%3E%3Ccircle cx='16' cy='18' r='3' fill='%2334d399'/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header">
+  <div class="container">
+    <nav class="nav" aria-label="Main">
+      <a class="brand" href="index.html"><svg class="brand__mark" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 3 28 10v14L16 31 4 24V10z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M16 3v10M28 10l-12 7M4 10l12 7M16 17v14" stroke="currentColor" stroke-width="1.1" stroke-opacity=".45"/><circle cx="16" cy="17" r="3.4" fill="currentColor"/></svg><span class="brand__name">GreenChem<em>X</em></span></a>
+      <ul class="nav__links">
+        <li><a class="nav__link" href="index.html">Home</a></li>
+        <li class="nav__item nav__item--sub">
+          <a class="nav__link" href="industries.html">Industries</a>
+          <button class="nav__sub-toggle" type="button" aria-expanded="false" aria-controls="menu-industries"><span class="sr-only">Show Industries pages</span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+          <ul class="nav__menu" id="menu-industries" hidden>
+            <li><a href="industries.html#batteries"><b>Batteries &amp; energy storage</b><span>Capacity fade, gas, coatings, safety</span></a></li>
+            <li><a href="industries.html#chemicals"><b>Specialty chemicals</b><span>Impurities, crystal form, stability</span></a></li>
+            <li><a href="industries.html#adhesives"><b>Adhesives, sealants &amp; coatings</b><span>Surfaces, cure, durability</span></a></li>
+            <li><a href="industries.html#composites"><b>Composites</b><span>Porosity, cure, joints</span></a></li>
+          </ul>
+        </li>
+        <li class="nav__item nav__item--sub">
+          <a class="nav__link" href="capabilities.html">Capabilities</a>
+          <button class="nav__sub-toggle" type="button" aria-expanded="false" aria-controls="menu-capabilities"><span class="sr-only">Show Capabilities pages</span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+          <ul class="nav__menu" id="menu-capabilities" hidden>
+            <li><a href="capabilities.html#root-cause"><b>Root-cause analysis</b><span>Identify possible mechanisms, then test them</span></a></li>
+            <li><a href="capabilities.html#characterisation"><b>Materials characterisation &amp; testing</b><span>Identify the material and assess how it may age</span></a></li>
+            <li><a href="capabilities.html#ip-support"><b>IP support &amp; expert witness</b><span>Technical evidence for patents and disputes</span></a></li>
+          </ul>
+        </li>
+        <li class="nav__item nav__item--sub">
+          <button class="nav__link nav__sub-toggle nav__sub-toggle--label is-current" type="button" aria-expanded="false" aria-controls="menu-resources">Resources <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+          <ul class="nav__menu nav__menu--resources" id="menu-resources" hidden>
+            <li><a href="case-studies.html"><b>Case Studies</b><span>Investigations written up in full</span></a></li>
+            <li><a href="insights.html" aria-current="true"><b>Market Insight</b><span>Materials and chemicals markets</span></a></li>
+            <li><a href="news.html"><b>Daily News</b><span>Short summaries, each weekday</span></a></li>
+            <li><a href="technical-notes.html"><b>Technical Notes</b><span>Two series of notes</span></a></li>
+            <li class="nav__menu-sub"><a href="library-notes.html"><b>Library Notes</b><span>Concepts from reference books</span></a></li>
+            <li class="nav__menu-sub"><a href="technology-developments.html"><b>Latest Technology Developments</b><span>Weekly publications and patents</span></a></li>
+            <li><a href="https://data.greenchemx.com/" target="_blank" rel="noopener"><b class="ext">Chemical Database<span class="sr-only"> (opens in a new tab)</span></b><span>Free, searchable chemical data</span></a></li>
+          </ul>
+        </li>
+        <li><a class="nav__link" href="about.html">About</a></li>
+      </ul>
+      <div class="nav__actions">
+        <a class="btn btn--primary nav__cta" href="contact.html">Start an enquiry</a>
+        <button class="nav__toggle" type="button" data-nav-open aria-expanded="false" aria-controls="mobile-nav"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>Menu</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<div class="drawer-backdrop" hidden></div>
+<div class="mobile-nav" id="mobile-nav" role="dialog" aria-modal="true" aria-label="Menu" hidden>
+  <div class="mobile-nav__head">
+    <a class="brand" href="index.html"><svg class="brand__mark" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 3 28 10v14L16 31 4 24V10z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M16 3v10M28 10l-12 7M4 10l12 7M16 17v14" stroke="currentColor" stroke-width="1.1" stroke-opacity=".45"/><circle cx="16" cy="17" r="3.4" fill="currentColor"/></svg><span class="brand__name">GreenChem<em>X</em></span></a>
+    <button class="mobile-nav__close" type="button" data-nav-close><span class="sr-only">Close menu</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+  </div>
+  <nav class="mobile-nav__body" aria-label="Mobile">
+    <ul class="mobile-nav__list">
+      <li><a class="mobile-nav__link" href="index.html">Home</a></li>
+      <li>
+        <a class="mobile-nav__link" href="industries.html">Industries</a>
+        <ul class="mobile-nav__sub">
+          <li><a href="industries.html#batteries">Batteries &amp; energy storage</a></li>
+          <li><a href="industries.html#chemicals">Specialty chemicals</a></li>
+          <li><a href="industries.html#adhesives">Adhesives, sealants &amp; coatings</a></li>
+          <li><a href="industries.html#composites">Composites</a></li>
+        </ul>
+      </li>
+      <li>
+        <a class="mobile-nav__link" href="capabilities.html">Capabilities</a>
+        <ul class="mobile-nav__sub">
+          <li><a href="capabilities.html#root-cause">Root-cause analysis</a></li>
+          <li><a href="capabilities.html#characterisation">Materials characterisation &amp; testing</a></li>
+          <li><a href="capabilities.html#ip-support">IP support &amp; expert witness</a></li>
+        </ul>
+      </li>
+      <li>
+        <p class="mobile-nav__link mobile-nav__label is-current" id="mnav-resources">Resources</p>
+        <ul class="mobile-nav__sub" aria-labelledby="mnav-resources">
+          <li><a href="case-studies.html">Case Studies</a></li>
+          <li><a href="insights.html" aria-current="true">Market Insight</a></li>
+          <li><a href="news.html">Daily News</a></li>
+          <li><a href="technical-notes.html">Technical Notes</a></li>
+          <li class="mobile-nav__deep"><a href="library-notes.html">Library Notes</a></li>
+          <li class="mobile-nav__deep"><a href="technology-developments.html">Latest Technology Developments</a></li>
+          <li><a class="ext" href="https://data.greenchemx.com/" target="_blank" rel="noopener">Chemical Database<span class="sr-only"> (opens in a new tab)</span></a></li>
+        </ul>
+      </li>
+      <li><a class="mobile-nav__link" href="about.html">About</a></li>
+    </ul>
+    <a class="btn btn--primary btn--lg" href="contact.html">Start an enquiry</a>
+  </nav>
+</div>
+
+<main id="main">
+
+  <div class="page-head">
+    <div class="container">
+      <ol class="breadcrumbs">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="insights.html">Market Insight</a></li>
+        <li>Design the investigation around competing hypotheses</li>
+      </ol>
+      <h1>Design the investigation around competing hypotheses</h1>
+      <p class="lede">How to design an analytical investigation around competing hypotheses so that it can rule explanations out.</p>
+      <p class="article__meta mt-6">Method &#183; Dec 2026 &#183; 5 min read</p>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container">
+      <article class="prose">
+<p>Before choosing a technique, write down what you would have to observe to rule out each plausible explanation. <a class="link" href="#src-1">[1]</a></p>
+<h3>The problem as a manufacturer meets it</h3>
+<p>Suppose a residue is found on a failed coating. The commissioning team needs to decide whether to investigate the manufacturing process, the failure conditions or the way the specimen was prepared for analysis. The residue may have been present before the failure, formed during it or been introduced during preparation. Frame each possibility as a hypothesis with a prediction the laboratory can check. <a class="link" href="#src-1">[1]</a> Simply confirming the presence of the residue on the prepared specimen leaves those explanations open. <a class="link" href="#src-1">[1]</a></p>
+<p>Start with the decision the investigation must support. If the team needs to know whether preparation accounts for the residue, specify what observation would contradict that explanation. <a class="link" href="#src-1">[1]</a> If the decision concerns the production lot, define which material the conclusion must describe. <a class="link" href="#src-3">[3]</a> An observation at the defect site can answer a question about that site while leaving a question about the lot unresolved. <a class="link" href="#src-3">[3]</a></p>
+<h3>What the evidence says</h3>
+<p>A useful test gives competing hypotheses different predictions. <a class="link" href="#src-1">[1]</a> If the suspect preparation step introduced all of the residue, a specimen from the same area that bypassed the suspect step should lack it. <a class="link" href="#src-1">[1]</a> Detecting the same residue on that specimen would rule out the step as the sole source, provided the method can distinguish the residue from the coating. [1, 2] The finding would leave open when the residue formed and whether it contributed to the failure. <a class="link" href="#src-1">[1]</a> Write down those limits before commissioning the test. <a class="link" href="#src-1">[1]</a></p>
+<p>The method must perform adequately in the material and under the conditions the laboratory will use. <a class="link" href="#src-2">[2]</a> Components of the coating can interfere with the measurement or alter the response. <a class="link" href="#src-2">[2]</a> Establish what the method can distinguish in that material before interpreting a weak or absent response. <a class="link" href="#src-2">[2]</a> Treat a non-detect as evidence against a hypothesis only if the method could have detected the predicted feature in the specimen under the conditions used. [1, 2]</p>
+<p>Sampling sets the reach of the conclusion. <a class="link" href="#src-3">[3]</a> If a hypothesis predicts a localised feature, keep material from the defect and from other locations separate so the comparison can test that prediction. [1, 3] If the result must represent a lot, account for variation across the material and for differences introduced during collection and physical preparation. <a class="link" href="#src-3">[3]</a> Repeating collection and analysis helps separate variability from sampling and variability from analysis. <a class="link" href="#src-3">[3]</a></p>
+<h3>What we would test first and why</h3>
+<p>Start with the comparison that can rule out the suspect preparation step as the sole source. <a class="link" href="#src-1">[1]</a> Use material from the affected area that has bypassed that step, where such material is available. <a class="link" href="#src-1">[1]</a> Choose a method that can distinguish the putative residue from the coating in that specimen. <a class="link" href="#src-2">[2]</a> If bypassing the step changes the specimen in a way that affects detectability, establish whether the resulting observation can still support the intended conclusion. <a class="link" href="#src-2">[2]</a></p>
+<p>Give each control a specific job. <a class="link" href="#src-2">[2]</a> Take a procedural blank through the suspect preparation route to check whether that route can produce the signal, and another through the alternative route used for the bypass specimen, so that route is not a hidden source. <a class="link" href="#src-2">[2]</a> Once the residue has been identified, check recovery by adding the target substance to a suitable material with a composition similar to the specimens. <a class="link" href="#src-2">[2]</a> Use a suitable reference material if the question concerns measurement bias. <a class="link" href="#src-2">[2]</a> Include a comparable unaffected specimen if the team needs to know whether the feature also occurs without the observed failure. <a class="link" href="#src-1">[1]</a> Decide in advance which conclusions depend on each control. [1, 2]</p>
+<p>Where the operator or preparation day could affect the response, compare affected and unaffected specimens within the same operator group or preparation batch. <a class="link" href="#src-4">[4]</a> Randomise the order within each group where practical. <a class="link" href="#src-4">[4]</a> Grouping holds the selected factor constant within each comparison. <a class="link" href="#src-4">[4]</a> Randomising the order helps limit the influence of factors that remain uncontrolled. <a class="link" href="#src-4">[4]</a></p>
+<p>Before running the test, record which outcomes would contradict each hypothesis and which would leave it open. <a class="link" href="#src-1">[1]</a> If the original finding and a repeat disagree, identify what the next comparison could resolve. <a class="link" href="#src-1">[1]</a> In pharmaceutical production, FDA guidance distinguishes retesting material from the original sample from drawing a fresh sample to investigate whether the original collection represented the lot. <a class="link" href="#src-5">[5]</a> It also calls for a scientific rationale and a planned endpoint for additional testing. <a class="link" href="#src-5">[5]</a> A later passing result alone is insufficient grounds to discard the original finding. <a class="link" href="#src-5">[5]</a></p>
+<h3>What remains open</h3>
+<p>Finding the residue on a specimen that bypassed the suspect step can narrow the investigation while leaving the timing and role of the residue open. [1, 2] Finding it on a comparable unaffected specimen would show that it can occur without the observed failure, at least in that specimen. <a class="link" href="#src-1">[1]</a> Its presence on the failed coating would then be insufficient on its own to establish cause. <a class="link" href="#src-1">[1]</a> Aim the next test at a prediction that differs between the explanations still in play. <a class="link" href="#src-1">[1]</a></p>
+<p>If a control fails or the available specimens cannot support the comparison, record which conclusion remains open and why. [1, 2, 3] Close the investigation record with the explanations the evidence ruled out, the conditions that make each exclusion valid and the observations still needed for the manufacturing decision. <a class="link" href="#src-1">[1]</a> When a pharmaceutical investigation remains inconclusive, FDA guidance calls for reporting and considering the original result alongside the later findings. <a class="link" href="#src-5">[5]</a></p>
+<h3>Sources</h3>
+<ol class="sources"><li id="src-1">John R. Platt, <a class="link" href="<a class="link" href="https://gwern.net/doc/philosophy/epistemology/1964-platt.pdf&quot;" rel="noopener">https://gwern.net/doc/philosophy/epistemology/1964-platt.pdf"</a> rel="noopener"><em>Strong Inference</em></a>, <em>Science</em>, 1964.</li><li id="src-2">Eurachem, <a class="link" href="<a class="link" href="https://www.eurachem.org/images/stories/Guides/pdf/MV_guide_3rd_ed_V1_EN.pdf&quot;" rel="noopener">https://www.eurachem.org/images/stories/Guides/pdf/MV_guide_3rd_ed_V1_EN.pdf"</a> rel="noopener"><em>The Fitness for Purpose of Analytical Methods</em></a>.</li><li id="src-3">Eurachem and partner organisations, <a class="link" href="<a class="link" href="https://eurachem.org/index.php/publications/guides/musamp&quot;" rel="noopener">https://eurachem.org/index.php/publications/guides/musamp"</a> rel="noopener"><em>Measurement Uncertainty Arising from Sampling</em></a>.</li><li id="src-4">NIST/SEMATECH, <a class="link" href="<a class="link" href="https://www.itl.nist.gov/div898/handbook/pri/section3/pri332.htm&quot;" rel="noopener">https://www.itl.nist.gov/div898/handbook/pri/section3/pri332.htm"</a> rel="noopener"><em>Randomized Block Designs</em></a>.</li><li id="src-5">US Food and Drug Administration, <a class="link" href="<a class="link" href="https://www.fda.gov/media/158416/download&quot;" rel="noopener">https://www.fda.gov/media/158416/download"</a> rel="noopener"><em>Investigating Out-of-Specification (OOS) Test Results for Pharmaceutical Production</em></a>.</li></ol>
+      </article>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__about">
+        <a class="brand" href="index.html"><svg class="brand__mark" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 3 28 10v14L16 31 4 24V10z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M16 3v10M28 10l-12 7M4 10l12 7M16 17v14" stroke="currentColor" stroke-width="1.1" stroke-opacity=".45"/><circle cx="16" cy="17" r="3.4" fill="currentColor"/></svg><span class="brand__name">GreenChem<em>X</em></span></a>
+        <p>Materials engineering consultancy led by Majid Sharifi. Investigation, evidence and decisions on materials.</p>
+        <p><a class="link" href="mailto:info@greenchemx.com">info@greenchemx.com</a></p>
+      </div>
+      <div class="footer__col">
+        <h2>Capabilities</h2>
+        <ul>
+          <li><a href="capabilities.html#root-cause">Root-cause analysis</a></li>
+          <li><a href="capabilities.html#characterisation">Materials characterisation &amp; testing</a></li>
+          <li><a href="capabilities.html#ip-support">IP support &amp; expert witness</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h2>Industries</h2>
+        <ul>
+          <li><a href="industries.html#batteries">Batteries &amp; energy storage</a></li>
+          <li><a href="industries.html#chemicals">Specialty chemicals</a></li>
+          <li><a href="industries.html#adhesives">Adhesives, sealants &amp; coatings</a></li>
+          <li><a href="industries.html#composites">Composites</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h2>Resources</h2>
+        <ul>
+          <li><a href="case-studies.html">Case Studies</a></li>
+          <li><a href="insights.html">Market Insight</a></li>
+          <li><a href="news.html">Daily News</a></li>
+          <li><a href="technical-notes.html">Technical Notes</a></li>
+          <li><a class="ext" href="https://data.greenchemx.com/" target="_blank" rel="noopener">Chemical Database<span class="sr-only"> (opens in a new tab)</span></a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h2>GreenChemX</h2>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>&copy; <span data-year>2026</span> GreenChemX. All rights reserved.</span>
+      <span>Confidential enquiries. Mutual NDA available before any technical discussion. <span class="confirm-tag">CONFIRM: NDA</span></span>
+      <span>Privacy notice <span class="confirm-tag">CONFIRM: enquiry-data handling and privacy notice</span></span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

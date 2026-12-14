@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two drone bonds failed. The likeliest culprit is a thin surface layer. | GreenChemX</title>
+<meta name="description" content="Root-cause analysis of adhesive failures in carbon-fibre bonded joints on a drone (UAV). The fracture surfaces suggest a thin, siloxane-rich weak boundary layer as the most likely cause.">
+<meta name="theme-color" content="#0b171d">
+<link rel="canonical" href="https://greenchemx.com/case-study-drone-bond-xps.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="GreenChemX">
+<meta property="og:title" content="Two drone bonds failed. The likeliest culprit is a thin surface layer.">
+<meta property="og:description" content="Root-cause analysis of adhesive failures in carbon-fibre bonded joints on a drone (UAV). The fracture surfaces suggest a thin, siloxane-rich weak boundary layer as the most likely cause.">
+<link rel="stylesheet" href="assets/css/main.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b171d'/%3E%3Cpath d='M16 6 26 12v12l-10 6-10-6V12z' fill='none' stroke='%2334d399' stroke-width='2'/%3E%3Ccircle cx='16' cy='18' r='3' fill='%2334d399'/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header">
+  <div class="container">
+    <nav class="nav" aria-label="Main">
+      <a class="brand" href="index.html"><svg class="brand__mark" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 3 28 10v14L16 31 4 24V10z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M16 3v10M28 10l-12 7M4 10l12 7M16 17v14" stroke="currentColor" stroke-width="1.1" stroke-opacity=".45"/><circle cx="16" cy="17" r="3.4" fill="currentColor"/></svg><span class="brand__name">GreenChem<em>X</em></span></a>
+      <ul class="nav__links">
+        <li><a class="nav__link" href="index.html">Home</a></li>
+        <li class="nav__item nav__item--sub">
+          <a class="nav__link" href="industries.html">Industries</a>
+          <button class="nav__sub-toggle" type="button" aria-expanded="false" aria-controls="menu-industries"><span class="sr-only">Show Industries pages</span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+          <ul class="nav__menu" id="menu-industries" hidden>
+            <li><a href="industries.html#batteries"><b>Batteries &amp; energy storage</b><span>Capacity fade, gas, coatings, safety</span></a></li>
+            <li><a href="industries.html#chemicals"><b>Specialty chemicals</b><span>Impurities, crystal form, stability</span></a></li>
+            <li><a href="industries.html#adhesives"><b>Adhesives, sealants &amp; coatings</b><span>Surfaces, cure, durability</span></a></li>
+            <li><a href="industries.html#composites"><b>Composites</b><span>Porosity, cure, joints</span></a></li>
+          </ul>
+        </li>
+        <li class="nav__item nav__item--sub">
+          <a class="nav__link" href="capabilities.html">Capabilities</a>
+          <button class="nav__sub-toggle" type="button" aria-expanded="false" aria-controls="menu-capabilities"><span class="sr-only">Show Capabilities pages</span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+          <ul class="nav__menu" id="menu-capabilities" hidden>
+            <li><a href="capabilities.html#root-cause"><b>Root-cause analysis</b><span>Identify possible mechanisms, then test them</span></a></li>
+            <li><a href="capabilities.html#characterisation"><b>Materials characterisation &amp; testing</b><span>Identify the material and assess how it may age</span></a></li>
+            <li><a href="capabilities.html#ip-support"><b>IP support &amp; expert witness</b><span>Technical evidence for patents and disputes</span></a></li>
+          </ul>
+        </li>
+        <li class="nav__item nav__item--sub">
+          <button class="nav__link nav__sub-toggle nav__sub-toggle--label is-current" type="button" aria-expanded="false" aria-controls="menu-resources">Resources <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+          <ul class="nav__menu nav__menu--resources" id="menu-resources" hidden>
+            <li><a href="case-studies.html" aria-current="true"><b>Case Studies</b><span>Investigations written up in full</span></a></li>
+            <li><a href="insights.html"><b>Market Insight</b><span>Materials and chemicals markets</span></a></li>
+            <li><a href="news.html"><b>Daily News</b><span>Short summaries, each weekday</span></a></li>
+            <li><a href="technical-notes.html"><b>Technical Notes</b><span>Two series of notes</span></a></li>
+            <li class="nav__menu-sub"><a href="library-notes.html"><b>Library Notes</b><span>Concepts from reference books</span></a></li>
+            <li class="nav__menu-sub"><a href="technology-developments.html"><b>Latest Technology Developments</b><span>Weekly publications and patents</span></a></li>
+            <li><a href="https://data.greenchemx.com/" target="_blank" rel="noopener"><b class="ext">Chemical Database<span class="sr-only"> (opens in a new tab)</span></b><span>Free, searchable chemical data</span></a></li>
+          </ul>
+        </li>
+        <li><a class="nav__link" href="about.html">About</a></li>
+      </ul>
+      <div class="nav__actions">
+        <a class="btn btn--primary nav__cta" href="contact.html">Start an enquiry</a>
+        <button class="nav__toggle" type="button" data-nav-open aria-expanded="false" aria-controls="mobile-nav"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>Menu</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<div class="drawer-backdrop" hidden></div>
+<div class="mobile-nav" id="mobile-nav" role="dialog" aria-modal="true" aria-label="Menu" hidden>
+  <div class="mobile-nav__head">
+    <a class="brand" href="index.html"><svg class="brand__mark" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 3 28 10v14L16 31 4 24V10z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M16 3v10M28 10l-12 7M4 10l12 7M16 17v14" stroke="currentColor" stroke-width="1.1" stroke-opacity=".45"/><circle cx="16" cy="17" r="3.4" fill="currentColor"/></svg><span class="brand__name">GreenChem<em>X</em></span></a>
+    <button class="mobile-nav__close" type="button" data-nav-close><span class="sr-only">Close menu</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+  </div>
+  <nav class="mobile-nav__body" aria-label="Mobile">
+    <ul class="mobile-nav__list">
+      <li><a class="mobile-nav__link" href="index.html">Home</a></li>
+      <li>
+        <a class="mobile-nav__link" href="industries.html">Industries</a>
+        <ul class="mobile-nav__sub">
+          <li><a href="industries.html#batteries">Batteries &amp; energy storage</a></li>
+          <li><a href="industries.html#chemicals">Specialty chemicals</a></li>
+          <li><a href="industries.html#adhesives">Adhesives, sealants &amp; coatings</a></li>
+          <li><a href="industries.html#composites">Composites</a></li>
+        </ul>
+      </li>
+      <li>
+        <a class="mobile-nav__link" href="capabilities.html">Capabilities</a>
+        <ul class="mobile-nav__sub">
+          <li><a href="capabilities.html#root-cause">Root-cause analysis</a></li>
+          <li><a href="capabilities.html#characterisation">Materials characterisation &amp; testing</a></li>
+          <li><a href="capabilities.html#ip-support">IP support &amp; expert witness</a></li>
+        </ul>
+      </li>
+      <li>
+        <p class="mobile-nav__link mobile-nav__label is-current" id="mnav-resources">Resources</p>
+        <ul class="mobile-nav__sub" aria-labelledby="mnav-resources">
+          <li><a href="case-studies.html" aria-current="true">Case Studies</a></li>
+          <li><a href="insights.html">Market Insight</a></li>
+          <li><a href="news.html">Daily News</a></li>
+          <li><a href="technical-notes.html">Technical Notes</a></li>
+          <li class="mobile-nav__deep"><a href="library-notes.html">Library Notes</a></li>
+          <li class="mobile-nav__deep"><a href="technology-developments.html">Latest Technology Developments</a></li>
+          <li><a class="ext" href="https://data.greenchemx.com/" target="_blank" rel="noopener">Chemical Database<span class="sr-only"> (opens in a new tab)</span></a></li>
+        </ul>
+      </li>
+      <li><a class="mobile-nav__link" href="about.html">About</a></li>
+    </ul>
+    <a class="btn btn--primary btn--lg" href="contact.html">Start an enquiry</a>
+  </nav>
+</div>
+
+<main id="main">
+
+  <div class="page-head">
+    <div class="container">
+      <ol class="breadcrumbs">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="case-studies.html">Case studies</a></li>
+        <li>Two drone bonds failed. The likeliest culprit is a thin surface layer.</li>
+      </ol>
+      <p class="eyebrow">Case study &#183; Adhesives &amp; composites</p>
+      <h1>Two drone bonds failed. The likeliest culprit is a thin surface layer.</h1>
+      <p class="lede">Root-cause analysis of adhesive failures in carbon-fibre bonded joints on a drone (UAV). The fracture surfaces suggest a thin, siloxane-rich weak boundary layer as the most likely cause.</p>
+      <p class="article__meta mt-6">Adhesives &amp; composites &#183; Dec 2026 &#183; 7 min read</p>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container">
+      <article class="prose case-study">
+<p>A client's lap-shear quality-control coupons, from bonded parts in a drone, were giving two different results. Both passing joints failed cohesively. The crack ran through the adhesive itself. Two failing joints appeared to separate at the surface of the carbon-fibre part instead.</p>
+<p>The task was to find out why. The most likely answer is a thin layer that belongs to neither the adhesive nor the substrate.</p>
+<h3>Why bonded joints in a drone are demanding</h3>
+<p>Lightweight composite drone wings are susceptible to fatigue and impact damage. Their spar-to-skin adhesive joints are particularly vulnerable to fatigue <a class="link" href="#src-1">[1]</a>. Bonding avoids drilling holes that cut fibres and concentrate stress. It also distributes the load over a larger area <a class="link" href="#src-2">[2]</a>. The joint relies on its interface. Exposure to temperature and humidity in service can weaken that interface and reduce joint strength and durability <a class="link" href="#src-2">[2]</a>.</p>
+<p>A lap-shear test records both the load reached and where the joint broke. ASTM D5573 provides a standard way to classify fracture surfaces visually. Categories include adhesive, cohesive and thin-layer cohesive failure. Mixed failures are recorded as combinations <a class="link" href="#src-3">[3]</a>.</p>
+<p>In a cohesive failure, the crack passes through the adhesive, leaving adhesive on both fracture faces <a class="link" href="#src-3">[3]</a>. An apparently adhesive failure can indicate separation at or near the interface. A possible explanation is a weak boundary layer. A contaminant or release-agent residue can form a film between adhesive and substrate. An apparently interfacial crack may actually run through that film <a class="link" href="#src-4">[4]</a>.</p>
+<p>A thin film calls for a surface-sensitive method. X-ray photoelectron spectroscopy (XPS) identifies elements and their chemical states in the outermost region of a surface. It is routinely used to investigate residues and other surface contaminants <a class="link" href="#src-5">[5]</a>.</p>
+<h3>How the investigation was approached</h3>
+<p>GreenChemX analysed the client's XPS spectra from both fracture faces of one passing joint and two failing joints. These comprised the side that retained the adhesive and the carbon-fibre side. A second passing joint had survey spectra only and was excluded from the comparison.</p>
+<p>The analysis also covered four spots on bare carbon-fibre substrate. A common carbon reference was used for charge correction. The silicon 2p peak on the adhesive face of the second failed joint came from an uncorrected scan.</p>
+<p>The investigation relied on chemical fingerprints. The substrate carries nitrogen and sulphur markers. The adhesive contains a little silicon and sulphur. Comparing these elements, with nitrogen assessed relative to carbon, helped distinguish adhesive, substrate and other surface material.</p>
+<h3>What the surfaces showed</h3>
+<p>The passing joint's fracture faces had similar chemistry. Their average served as the working reference for bulk adhesive.</p>
+<p>Both failed joints had silicon-rich adhesive faces, with very little reported sulphur. This distinguished them from both the passing joint and the bare substrate. The reported sulphur levels fell below the survey uncertainty. The extent of sulphur depletion relative to silicon therefore remains uncertain.</p>
+<p>Neither failed carbon-fibre face resembled bare substrate. Nitrogen was the steadier marker because one bare-substrate spot showed no sulphur. Both failed carbon-fibre faces showed less nitrogen relative to carbon than bare substrate.</p>
+<p>The markers disagreed in detail. The first failed joint showed substrate-like sulphur but no additional nitrogen. The second showed the reverse. Both surfaces appeared partly covered, possibly by a very thin film or patchy deposits. Film thickness was not measured.</p>
+<p>Both failed carbon-fibre faces charged more strongly under the X-ray beam than bare substrate. The adhesive-covered carbon-fibre face of the passing joint also charged strongly. Charging is consistent with the presence of insulating material but cannot distinguish adhesive from a weak boundary layer.</p>
+<p>The passing joint fractured through bulk adhesive. Both failed joints most likely fractured in or along a thin, silicon-rich, sulphur-poor layer on the carbon-fibre surface. This interpretation is less certain for the second failed joint. The layer's precise location, thickness and composition remain unconfirmed.</p>
+<h3>Reading the chemistry of the layer</h3>
+<p>On the first failed joint, the increase in oxygen accompanying silicon enrichment was smaller than expected for intact silane, even allowing for uncertainty. The chemistry is consistent with a condensed layer containing siloxane (Si–O–Si). How and when it formed remain unknown.</p>
+<p>None of the condensed silane references considered individually explained the elemental changes. A predominantly silicone-like (PDMS-type) siloxane fitted better. On the first failed joint, the silicon 2p peak also fell within the silicone range, although uncertainty in its position means this supports rather than proves the point.</p>
+<p>If confirmed, silicone would suggest an external source. Evidence from the second failed joint is weaker because its adhesive-face silicon scan was uncorrected. No corresponding assessment of oxygen enrichment relative to silicon was available.</p>
+<p>Both faces of the second failed joint showed more nitrogen relative to carbon than the adhesive reference. The nitrogen 1s peak was consistent with neutral amine. Oxygen decreased as nitrogen increased. Ammonium made only a minor contribution, and no carbamate signal was detected.</p>
+<p>Amine blush can develop when an exposed amine-containing surface reacts with atmospheric moisture and carbon dioxide before gelation. Products can include ammonium carbamate and related salts <a class="link" href="#src-6">[6]</a>.</p>
+<p>The findings neither establish nor exclude blush. One unconfirmed possibility is that reaction products formed and subsequently decomposed during cure. An open-time trial could test this hypothesis.</p>
+<h3>The most likely root cause</h3>
+<ul><li><strong>What failed.</strong> Most likely a thin, condensed siloxane weak boundary layer on the carbon-fibre surface. Evidence points towards this layer on both failed joints, less firmly on the second, and gives no such indication on the passing joint. Its composition and extent remain uncertain.</li></ul>
+<ul><li><strong>Possible source for the first failed joint.</strong> External silicone contamination, potentially from a release agent. The source remains untraced.</li></ul>
+<ul><li><strong>Possible contributor for the second failed joint.</strong> Excessive open time in humid air before joint closure. This remains untested.</li></ul>
+<h3>How to confirm it</h3>
+<p>Surface chemistry narrows the field but does not settle the cause, so GreenChemX recommended the following checks. None has yet been carried out.</p>
+<ul><li>Use ToF-SIMS on the failed adhesive faces to look for fragment ions characteristic of silicone <a class="link" href="#src-7">[7]</a>.</li></ul>
+<ul><li>Audit release agents, peel plies, tapes, tooling and other contact materials. Compare exposure histories for passing and failing parts.</li></ul>
+<ul><li>Vary open time under controlled humidity. Follow bonding with lap-shear testing and XPS.</li></ul>
+<ul><li>Examine fracture faces by FTIR for the Si–CH₃ band associated with silicone.</li></ul>
+<ul><li>Obtain high-resolution XPS spectra of fracture faces, cured bulk adhesive and substrate prepared exactly as for bonding. Establish both reference fingerprints.</li></ul>
+<h3>What this means if you bond composites</h3>
+<ul><li>Record failure mode alongside lap-shear load using standard categories <a class="link" href="#src-3">[3]</a>. Investigate any shift from cohesive towards adhesive failure.</li></ul>
+<ul><li>Keep silicone away from bonding surfaces. Silicone release agents can introduce weak boundary layers. Silicone spreads readily across most surfaces and can travel through contact or airborne transfer <a class="link" href="#src-4">[4]</a>.</li></ul>
+<ul><li>Specify, control and record open time and humidity. A conference presentation reported lower fracture energy when paste adhesives were left open to air before bonding, at both lower and higher humidity <a class="link" href="#src-6">[6]</a>.</li></ul>
+<ul><li>Retain reference samples of clean substrate and cured bulk adhesive to support future investigations.</li></ul>
+<p><strong>About this study.</strong> Client and product details are withheld. The adhesive and substrate are described generically. The findings come from GreenChemX's analysis of the client's surface measurements. The proposed root cause remains the explanation best supported by the available evidence, pending confirmation.</p>
+<h3>Sources</h3>
+<ol class="sources"><li id="src-1">Farrar, Gobbato, Conte, Kosmatke and Oliver, Damage prognosis of adhesively-bonded joints in laminated composite structural components of unmanned aerial vehicles, 2009. <a class="link" href="https://www.osti.gov/biblio/988322" rel="noopener">https://www.osti.gov/biblio/988322</a></li></ol>
+<ol class="sources"><li id="src-2">Ramezani, Simoes, Carbas, Marques and da Silva, Developments in Laminate Modification of Adhesively Bonded Composite Joints, 2023. <a class="link" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9861377" rel="noopener">https://pmc.ncbi.nlm.nih.gov/articles/PMC9861377</a></li></ol>
+<ol class="sources"><li id="src-3">ASTM International, ASTM D5573-99 (reapproved 2019), Standard Practice for Classifying Failure Modes in Fiber-Reinforced-Plastic (FRP) Joints, 2019.</li></ol>
+<ol class="sources"><li id="src-4">E. M. Petrie (Omnexus), Addressing Silicone Contamination Issues (white paper), 2013. <a class="link" href="https://www.smtnet.com/library/files/upload/Silicone_Contamination_white_paper.pdf" rel="noopener">https://www.smtnet.com/library/files/upload/Silicone_Contamination_white_paper.pdf</a></li></ol>
+<ol class="sources"><li id="src-5">University of Nottingham, Nanoscale and Microscale Research Centre, X-ray photoelectron spectroscopy (XPS) flyer, 2023. <a class="link" href="https://www.nottingham.ac.uk/nmrc-commercial/documents/document/x-ray-photoelectron-spectrosocopy-web.pdf" rel="noopener">https://www.nottingham.ac.uk/nmrc-commercial/documents/document/x-ray-photoelectron-spectrosocopy-web.pdf</a></li></ol>
+<ol class="sources"><li id="src-6">Flinn et al. (University of Washington), Improving Adhesive Bonding of Composites Through Surface Characterization: Effect of amine blush on bond quality (conference slides), c. 2015. <a class="link" href="https://wichita.edu/industry_and_defense/NIAR/Documents/jams-presentations/3-Flinn-Improving-Adhesive-Bonding.pdf" rel="noopener">https://wichita.edu/industry_and_defense/NIAR/Documents/jams-presentations/3-Flinn-Improving-Adhesive-Bonding.pdf</a></li></ol>
+<ol class="sources"><li id="src-7">Tyler, Hook, Pelster, Williams, Alexander and Arlinghaus, Development and characterization of a stable adhesive bond between a poly(dimethylsiloxane) catheter material and a bacterial biofilm resistant acrylate polymer coating, 2017. <a class="link" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5441992" rel="noopener">https://pmc.ncbi.nlm.nih.gov/articles/PMC5441992</a></li></ol>
+      </article>
+
+      <div class="cs-cta" data-reveal>
+        <div>
+          <h2>A similar question?</h2>
+          <p class="muted">Describe the material, the application and the decision ahead in a few lines.</p>
+        </div>
+        <a class="btn btn--primary btn--lg" href="contact.html">Start an enquiry</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__about">
+        <a class="brand" href="index.html"><svg class="brand__mark" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 3 28 10v14L16 31 4 24V10z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M16 3v10M28 10l-12 7M4 10l12 7M16 17v14" stroke="currentColor" stroke-width="1.1" stroke-opacity=".45"/><circle cx="16" cy="17" r="3.4" fill="currentColor"/></svg><span class="brand__name">GreenChem<em>X</em></span></a>
+        <p>Materials engineering consultancy led by Majid Sharifi. Investigation, evidence and decisions on materials.</p>
+        <p><a class="link" href="mailto:info@greenchemx.com">info@greenchemx.com</a></p>
+      </div>
+      <div class="footer__col">
+        <h2>Capabilities</h2>
+        <ul>
+          <li><a href="capabilities.html#root-cause">Root-cause analysis</a></li>
+          <li><a href="capabilities.html#characterisation">Materials characterisation &amp; testing</a></li>
+          <li><a href="capabilities.html#ip-support">IP support &amp; expert witness</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h2>Industries</h2>
+        <ul>
+          <li><a href="industries.html#batteries">Batteries &amp; energy storage</a></li>
+          <li><a href="industries.html#chemicals">Specialty chemicals</a></li>
+          <li><a href="industries.html#adhesives">Adhesives, sealants &amp; coatings</a></li>
+          <li><a href="industries.html#composites">Composites</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h2>Resources</h2>
+        <ul>
+          <li><a href="case-studies.html">Case Studies</a></li>
+          <li><a href="insights.html">Market Insight</a></li>
+          <li><a href="news.html">Daily News</a></li>
+          <li><a href="technical-notes.html">Technical Notes</a></li>
+          <li><a class="ext" href="https://data.greenchemx.com/" target="_blank" rel="noopener">Chemical Database<span class="sr-only"> (opens in a new tab)</span></a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h2>GreenChemX</h2>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>&copy; <span data-year>2026</span> GreenChemX. All rights reserved.</span>
+      <span>Confidential enquiries. Mutual NDA available before any technical discussion. <span class="confirm-tag">CONFIRM: NDA</span></span>
+      <span>Privacy notice <span class="confirm-tag">CONFIRM: enquiry-data handling and privacy notice</span></span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

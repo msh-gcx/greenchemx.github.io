@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What makes a composite porosity limit defensible? | GreenChemX</title>
+<meta name="description" content="Why inherited porosity limits for composite parts need a traceable basis, and how to test whether one is defensible.">
+<meta name="theme-color" content="#0b171d">
+<link rel="canonical" href="https://greenchemx.com/insight-composite-porosity-limits.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="GreenChemX">
+<meta property="og:title" content="What makes a composite porosity limit defensible?">
+<meta property="og:description" content="Why inherited porosity limits for composite parts need a traceable basis, and how to test whether one is defensible.">
+<link rel="stylesheet" href="assets/css/main.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b171d'/%3E%3Cpath d='M16 6 26 12v12l-10 6-10-6V12z' fill='none' stroke='%2334d399' stroke-width='2'/%3E%3Ccircle cx='16' cy='18' r='3' fill='%2334d399'/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header">
+  <div class="container">
+    <nav class="nav" aria-label="Main">
+      <a class="brand" href="index.html"><svg class="brand__mark" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 3 28 10v14L16 31 4 24V10z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M16 3v10M28 10l-12 7M4 10l12 7M16 17v14" stroke="currentColor" stroke-width="1.1" stroke-opacity=".45"/><circle cx="16" cy="17" r="3.4" fill="currentColor"/></svg><span class="brand__name">GreenChem<em>X</em></span></a>
+      <ul class="nav__links">
+        <li><a class="nav__link" href="index.html">Home</a></li>
+        <li class="nav__item nav__item--sub">
+          <a class="nav__link" href="industries.html">Industries</a>
+          <button class="nav__sub-toggle" type="button" aria-expanded="false" aria-controls="menu-industries"><span class="sr-only">Show Industries pages</span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+          <ul class="nav__menu" id="menu-industries" hidden>
+            <li><a href="industries.html#batteries"><b>Batteries &amp; energy storage</b><span>Capacity fade, gas, coatings, safety</span></a></li>
+            <li><a href="industries.html#chemicals"><b>Specialty chemicals</b><span>Impurities, crystal form, stability</span></a></li>
+            <li><a href="industries.html#adhesives"><b>Adhesives, sealants &amp; coatings</b><span>Surfaces, cure, durability</span></a></li>
+            <li><a href="industries.html#composites"><b>Composites</b><span>Porosity, cure, joints</span></a></li>
+          </ul>
+        </li>
+        <li class="nav__item nav__item--sub">
+          <a class="nav__link" href="capabilities.html">Capabilities</a>
+          <button class="nav__sub-toggle" type="button" aria-expanded="false" aria-controls="menu-capabilities"><span class="sr-only">Show Capabilities pages</span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+          <ul class="nav__menu" id="menu-capabilities" hidden>
+            <li><a href="capabilities.html#root-cause"><b>Root-cause analysis</b><span>Identify possible mechanisms, then test them</span></a></li>
+            <li><a href="capabilities.html#characterisation"><b>Materials characterisation &amp; testing</b><span>Identify the material and assess how it may age</span></a></li>
+            <li><a href="capabilities.html#ip-support"><b>IP support &amp; expert witness</b><span>Technical evidence for patents and disputes</span></a></li>
+          </ul>
+        </li>
+        <li class="nav__item nav__item--sub">
+          <button class="nav__link nav__sub-toggle nav__sub-toggle--label is-current" type="button" aria-expanded="false" aria-controls="menu-resources">Resources <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+          <ul class="nav__menu nav__menu--resources" id="menu-resources" hidden>
+            <li><a href="case-studies.html"><b>Case Studies</b><span>Investigations written up in full</span></a></li>
+            <li><a href="insights.html" aria-current="true"><b>Market Insight</b><span>Materials and chemicals markets</span></a></li>
+            <li><a href="news.html"><b>Daily News</b><span>Short summaries, each weekday</span></a></li>
+            <li><a href="technical-notes.html"><b>Technical Notes</b><span>Two series of notes</span></a></li>
+            <li class="nav__menu-sub"><a href="library-notes.html"><b>Library Notes</b><span>Concepts from reference books</span></a></li>
+            <li class="nav__menu-sub"><a href="technology-developments.html"><b>Latest Technology Developments</b><span>Weekly publications and patents</span></a></li>
+            <li><a href="https://data.greenchemx.com/" target="_blank" rel="noopener"><b class="ext">Chemical Database<span class="sr-only"> (opens in a new tab)</span></b><span>Free, searchable chemical data</span></a></li>
+          </ul>
+        </li>
+        <li><a class="nav__link" href="about.html">About</a></li>
+      </ul>
+      <div class="nav__actions">
+        <a class="btn btn--primary nav__cta" href="contact.html">Start an enquiry</a>
+        <button class="nav__toggle" type="button" data-nav-open aria-expanded="false" aria-controls="mobile-nav"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>Menu</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<div class="drawer-backdrop" hidden></div>
+<div class="mobile-nav" id="mobile-nav" role="dialog" aria-modal="true" aria-label="Menu" hidden>
+  <div class="mobile-nav__head">
+    <a class="brand" href="index.html"><svg class="brand__mark" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 3 28 10v14L16 31 4 24V10z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M16 3v10M28 10l-12 7M4 10l12 7M16 17v14" stroke="currentColor" stroke-width="1.1" stroke-opacity=".45"/><circle cx="16" cy="17" r="3.4" fill="currentColor"/></svg><span class="brand__name">GreenChem<em>X</em></span></a>
+    <button class="mobile-nav__close" type="button" data-nav-close><span class="sr-only">Close menu</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+  </div>
+  <nav class="mobile-nav__body" aria-label="Mobile">
+    <ul class="mobile-nav__list">
+      <li><a class="mobile-nav__link" href="index.html">Home</a></li>
+      <li>
+        <a class="mobile-nav__link" href="industries.html">Industries</a>
+        <ul class="mobile-nav__sub">
+          <li><a href="industries.html#batteries">Batteries &amp; energy storage</a></li>
+          <li><a href="industries.html#chemicals">Specialty chemicals</a></li>
+          <li><a href="industries.html#adhesives">Adhesives, sealants &amp; coatings</a></li>
+          <li><a href="industries.html#composites">Composites</a></li>
+        </ul>
+      </li>
+      <li>
+        <a class="mobile-nav__link" href="capabilities.html">Capabilities</a>
+        <ul class="mobile-nav__sub">
+          <li><a href="capabilities.html#root-cause">Root-cause analysis</a></li>
+          <li><a href="capabilities.html#characterisation">Materials characterisation &amp; testing</a></li>
+          <li><a href="capabilities.html#ip-support">IP support &amp; expert witness</a></li>
+        </ul>
+      </li>
+      <li>
+        <p class="mobile-nav__link mobile-nav__label is-current" id="mnav-resources">Resources</p>
+        <ul class="mobile-nav__sub" aria-labelledby="mnav-resources">
+          <li><a href="case-studies.html">Case Studies</a></li>
+          <li><a href="insights.html" aria-current="true">Market Insight</a></li>
+          <li><a href="news.html">Daily News</a></li>
+          <li><a href="technical-notes.html">Technical Notes</a></li>
+          <li class="mobile-nav__deep"><a href="library-notes.html">Library Notes</a></li>
+          <li class="mobile-nav__deep"><a href="technology-developments.html">Latest Technology Developments</a></li>
+          <li><a class="ext" href="https://data.greenchemx.com/" target="_blank" rel="noopener">Chemical Database<span class="sr-only"> (opens in a new tab)</span></a></li>
+        </ul>
+      </li>
+      <li><a class="mobile-nav__link" href="about.html">About</a></li>
+    </ul>
+    <a class="btn btn--primary btn--lg" href="contact.html">Start an enquiry</a>
+  </nav>
+</div>
+
+<main id="main">
+
+  <div class="page-head">
+    <div class="container">
+      <ol class="breadcrumbs">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="insights.html">Market Insight</a></li>
+        <li>What makes a composite porosity limit defensible?</li>
+      </ol>
+      <h1>What makes a composite porosity limit defensible?</h1>
+      <p class="lede">Why inherited porosity limits for composite parts need a traceable basis, and how to test whether one is defensible.</p>
+      <p class="article__meta mt-6">Composites &#183; Dec 2026 &#183; 5 min read</p>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container">
+      <article class="prose">
+<p><em>An inherited limit is defensible when the voids it permits, the inspection used to enforce it and the evidence for component performance can be traced to the same acceptance decision. <a class="link" href="#src-1">[1]</a><a class="link" href="#src-4">[4]</a><a class="link" href="#src-5">[5]</a><a class="link" href="#src-6">[6]</a></em></p>
+<h3>The problem on the drawing</h3>
+<p>Suppose the drawing specifies a porosity limit. Before carrying that limit over to a new component, recover the basis for it. Which material and manufacturing process did it cover? Which inspection procedure was used? Which regions and failure modes did the supporting tests address? If that record is incomplete, treat the inherited limit as a candidate for validation. <a class="link" href="#src-5">[5]</a><a class="link" href="#src-6">[6]</a></p>
+<p>Start by asking what the specified result represents. Bulk void content describes how much of the laminate is occupied by voids. <a class="link" href="#src-1">[1]</a> It leaves their size, shape and distribution unresolved. <a class="link" href="#src-1">[1]</a> Similar bulk results can describe dispersed pores within fibre bundles or voids concentrated along a ply interface. <a class="link" href="#src-1">[1]</a> The reinforcement architecture and manufacturing route influence where those voids form. <a class="link" href="#src-1">[1]</a></p>
+<p>Then ask how the acceptance decision is made on the shop floor. If the procedure uses ultrasonic signal loss, establish how that indication relates to the voids produced by the process. The link to performance depends on which voids are present, where they lie and how the component is loaded. <a class="link" href="#src-1">[1]</a><a class="link" href="#src-2">[2]</a><a class="link" href="#src-4">[4]</a><a class="link" href="#src-5">[5]</a></p>
+<h3>What the evidence says</h3>
+<p>In one study of carbon fibre–epoxy laminates, short-beam tests showed lower shear strength in specimens with greater porosity. <a class="link" href="#src-2">[2]</a> Sections taken after failure showed cracks linking voids within plies and along ply interfaces. <a class="link" href="#src-2">[2]</a> That observation gives a reason to examine where voids cluster when the relevant failure mode involves interlaminar shear. <a class="link" href="#src-2">[2]</a> The study does not set an allowable for a specific component, so that needs representative testing. <a class="link" href="#src-2">[2]</a><a class="link" href="#src-5">[5]</a></p>
+<p>Loading can change the significance of a local void population. <a class="link" href="#src-3">[3]</a> In a tomography study of woven coupons with an open hole, the stress concentration at the hole largely governed the failure path under a steadily increasing tensile load. <a class="link" href="#src-3">[3]</a> Under cyclic loading, cracks often occupied the same regions as voids, and damage also accumulated near fibre crimp. <a class="link" href="#src-3">[3]</a> For a component governed by fatigue, use cyclic evidence to assess the proposed limit in a representative detail. <a class="link" href="#src-3">[3]</a><a class="link" href="#src-5">[5]</a></p>
+<p>Inspection adds a separate question. In the carbon fibre–epoxy study, the interpretation of pulse-echo signal loss accounted for surface losses and attenuation within the laminate alongside the contribution attributed to voids. <a class="link" href="#src-2">[2]</a> The authors identified realistic void shapes and interactions between voids as areas where their model needed further development. <a class="link" href="#src-2">[2]</a> Treat the relationship between signal loss and porosity as something to verify for the production laminate and inspection set-up. <a class="link" href="#src-2">[2]</a></p>
+<h3>What to test first and why</h3>
+<p>First, select a production-representative detail from a region where the governing load or failure mode makes porosity a concern. Include the material, lay-up and manufacturing process covered by the proposed acceptance rule. Select specimens near the proposed acceptance boundary so the evidence addresses the condition the rule would allow. <a class="link" href="#src-1">[1]</a><a class="link" href="#src-5">[5]</a></p>
+<p>Inspect the detail with the intended production procedure and compare the indications with sections or X-ray computed tomography. Use those observations to establish where the voids lie, what shapes they take and whether they are dispersed or clustered. Compare areas with clear indications with areas the procedure would accept. Repeat the inspection to check whether the acceptance decision is consistent in the regions that matter. <a class="link" href="#src-2">[2]</a><a class="link" href="#src-4">[4]</a><a class="link" href="#src-6">[6]</a></p>
+<p>Check access on the component itself. Pulse-echo ultrasonics can work from a single accessible face, while through-transmission requires access to opposing faces. <a class="link" href="#src-4">[4]</a> X-ray computed tomography can locate internal features through the volume and can help interpret indications on selected specimens. <a class="link" href="#src-4">[4]</a> Establish what the production procedure can resolve with the access and coverage available on the finished part. <a class="link" href="#src-4">[4]</a><a class="link" href="#src-6">[6]</a></p>
+<p>Then test representative material containing the void populations the rule would permit. Choose the loading and environmental conditions around the failure mode the component must resist. Examine where damage developed in relation to the voids and the stressed region. <a class="link" href="#src-2">[2]</a><a class="link" href="#src-3">[3]</a> For aircraft composite structures, FAA guidance advises including both permitted manufacturing defects and defects that can escape detection in static strength substantiation. <a class="link" href="#src-5">[5]</a> Where a critical flaw cannot be inspected on the finished part, the guidance describes using process controls and destructive inspection of selected details. <a class="link" href="#src-5">[5]</a></p>
+<h3>What remains open</h3>
+<p>The studies explain why a porosity limit needs a defined scope. <a class="link" href="#src-1">[1]</a><a class="link" href="#src-2">[2]</a><a class="link" href="#src-3">[3]</a> The component decision still needs evidence on the voids the actual process produces, the inspection’s sensitivity and repeatability in critical regions, and the performance of representative material near the proposed limit. <a class="link" href="#src-1">[1]</a><a class="link" href="#src-4">[4]</a><a class="link" href="#src-5">[5]</a><a class="link" href="#src-6">[6]</a> Until those points are established, treat the inherited limit as unvalidated and the evidence as the case for a test programme. <a class="link" href="#src-1">[1]</a><a class="link" href="#src-2">[2]</a><a class="link" href="#src-3">[3]</a><a class="link" href="#src-4">[4]</a><a class="link" href="#src-5">[5]</a><a class="link" href="#src-6">[6]</a></p>
+<p>Record the material and process covered, the regions where the criterion applies, the inspection procedure used to make the decision and the structural evidence that supports it. Revisit that basis when a change in lay-up, cure, geometry or inspection could alter the void population, its detectability or its effect on the governing failure mode. <a class="link" href="#src-1">[1]</a><a class="link" href="#src-4">[4]</a><a class="link" href="#src-5">[5]</a><a class="link" href="#src-6">[6]</a> That record gives the design authority and quality team a basis for deciding whether the limit can carry over to another component. <a class="link" href="#src-1">[1]</a><a class="link" href="#src-4">[4]</a><a class="link" href="#src-5">[5]</a><a class="link" href="#src-6">[6]</a></p>
+<h3>Sources</h3>
+<ol class="sources"><li id="src-1"><a class="link" href="<a class="link" href="https://journals.sagepub.com/doi/full/10.1177/0021998318772152&quot;" rel="noopener">https://journals.sagepub.com/doi/full/10.1177/0021998318772152"</a> rel="noopener">Review of void formation and mechanical performance in fibre-reinforced composites</a></li><li id="src-2"><a class="link" href="<a class="link" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11637026/pdf/&quot;" rel="noopener">https://pmc.ncbi.nlm.nih.gov/articles/PMC11637026/pdf/"</a> rel="noopener">Study of ultrasonic attenuation and shear failure in porous carbon fibre–epoxy laminates</a></li><li id="src-3"><a class="link" href="<a class="link" href="https://www.mdpi.com/2504-477x/10/5/247&quot;" rel="noopener">https://www.mdpi.com/2504-477x/10/5/247"</a> rel="noopener">X-ray tomography study of fatigue delamination in notched woven composites</a></li><li id="src-4"><a class="link" href="<a class="link" href="https://www.frontiersin.org/journals/materials/articles/10.3389/fmats.2022.986645/full&quot;" rel="noopener">https://www.frontiersin.org/journals/materials/articles/10.3389/fmats.2022.986645/full"</a> rel="noopener">Review of non-destructive inspection methods for fibre-reinforced composites</a></li><li id="src-5"><a class="link" href="<a class="link" href="https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_20-107B_with_change_1.pdf&quot;" rel="noopener">https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_20-107B_with_change_1.pdf"</a> rel="noopener">FAA advisory circular on composite aircraft structures</a></li><li id="src-6"><a class="link" href="<a class="link" href="https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_21-26A.pdf&quot;" rel="noopener">https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_21-26A.pdf"</a> rel="noopener">FAA advisory circular on quality systems for composite manufacturing</a></li></ol>
+      </article>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__about">
+        <a class="brand" href="index.html"><svg class="brand__mark" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 3 28 10v14L16 31 4 24V10z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M16 3v10M28 10l-12 7M4 10l12 7M16 17v14" stroke="currentColor" stroke-width="1.1" stroke-opacity=".45"/><circle cx="16" cy="17" r="3.4" fill="currentColor"/></svg><span class="brand__name">GreenChem<em>X</em></span></a>
+        <p>Materials engineering consultancy led by Majid Sharifi. Investigation, evidence and decisions on materials.</p>
+        <p><a class="link" href="mailto:info@greenchemx.com">info@greenchemx.com</a></p>
+      </div>
+      <div class="footer__col">
+        <h2>Capabilities</h2>
+        <ul>
+          <li><a href="capabilities.html#root-cause">Root-cause analysis</a></li>
+          <li><a href="capabilities.html#characterisation">Materials characterisation &amp; testing</a></li>
+          <li><a href="capabilities.html#ip-support">IP support &amp; expert witness</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h2>Industries</h2>
+        <ul>
+          <li><a href="industries.html#batteries">Batteries &amp; energy storage</a></li>
+          <li><a href="industries.html#chemicals">Specialty chemicals</a></li>
+          <li><a href="industries.html#adhesives">Adhesives, sealants &amp; coatings</a></li>
+          <li><a href="industries.html#composites">Composites</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h2>Resources</h2>
+        <ul>
+          <li><a href="case-studies.html">Case Studies</a></li>
+          <li><a href="insights.html">Market Insight</a></li>
+          <li><a href="news.html">Daily News</a></li>
+          <li><a href="technical-notes.html">Technical Notes</a></li>
+          <li><a class="ext" href="https://data.greenchemx.com/" target="_blank" rel="noopener">Chemical Database<span class="sr-only"> (opens in a new tab)</span></a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h2>GreenChemX</h2>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>&copy; <span data-year>2026</span> GreenChemX. All rights reserved.</span>
+      <span>Confidential enquiries. Mutual NDA available before any technical discussion. <span class="confirm-tag">CONFIRM: NDA</span></span>
+      <span>Privacy notice <span class="confirm-tag">CONFIRM: enquiry-data handling and privacy notice</span></span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
