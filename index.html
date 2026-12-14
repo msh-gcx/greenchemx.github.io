@@ -1,56 +1,36 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en-GB">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>GreenChemX — Technical Consulting in Materials Science, Chemistry &amp; Chemical Engineering</title>
-<meta name="description" content="Independent technical consultancy for semiconductor, photovoltaic, battery, specialty chemical, adhesive and composite manufacturers. Failure analysis, process engineering and scale-up, and advanced characterization and materials testing.">
-<meta name="theme-color" content="#071319">
+<title>GreenChemX | Materials engineering consultancy</title>
+<meta name="description" content="Root-cause analysis, materials characterisation and IP support for batteries, specialty chemicals, adhesives and composites. Led by Majid Sharifi.">
+<meta name="theme-color" content="#0b171d">
 <link rel="canonical" href="https://greenchemx.com/">
-
 <meta property="og:type" content="website">
-<meta property="og:title" content="GreenChemX — Technical Consulting in Materials Science &amp; Chemical Engineering">
-<meta property="og:description" content="The technical team manufacturers call when the material is the problem. Failure analysis, process engineering and scale-up, and advanced characterization across semiconductors, PV, batteries, chemicals, adhesives and composites.">
-<meta property="og:url" content="https://greenchemx.com/">
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<meta property="og:site_name" content="GreenChemX">
+<meta property="og:title" content="GreenChemX | Materials engineering consultancy">
+<meta property="og:description" content="Root-cause analysis, materials characterisation and IP support for batteries, specialty chemicals, adhesives and composites. Led by Majid Sharifi.">
 <link rel="stylesheet" href="assets/css/main.css">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23071319'/%3E%3Cpath d='M16 6 26 12v12l-10 6-10-6V12z' fill='none' stroke='%2334d399' stroke-width='2'/%3E%3Ccircle cx='16' cy='18' r='3' fill='%2334d399'/%3E%3C/svg%3E">
-
-<script>
-  // Applied before first paint so the theme never flashes, and marks the
-  // document as scripted so scroll-reveal only hides what it can un-hide.
-  (function () {
-    document.documentElement.classList.add('has-js');
-    try {
-      var stored = localStorage.getItem('gcx-theme');
-      var theme = stored || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-      document.documentElement.setAttribute('data-theme', theme);
-    } catch (e) {}
-  })();
-</script>
-
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b171d'/%3E%3Cpath d='M16 6 26 12v12l-10 6-10-6V12z' fill='none' stroke='%2334d399' stroke-width='2'/%3E%3Ccircle cx='16' cy='18' r='3' fill='%2334d399'/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add('js');</script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
   "name": "GreenChemX",
-  "description": "Independent technical consultancy in materials science, chemistry and chemical engineering.",
+  "description": "Materials engineering consultancy led by Majid Sharifi: root-cause analysis, materials characterisation and testing, and IP support and expert witness services.",
   "url": "https://greenchemx.com/",
   "email": "info@greenchemx.com",
-  "areaServed": "Worldwide",
+  "founder": { "@type": "Person", "name": "Majid Sharifi" },
   "knowsAbout": [
-    "Materials science",
-    "Semiconductor process integration",
-    "Photovoltaic device engineering",
-    "Lithium-ion battery materials",
-    "Specialty chemical formulation",
-    "Adhesives and sealants",
-    "Polymer matrix composites",
-    "Failure analysis",
-    "Process engineering and scale-up",
-    "Advanced materials characterization"
+    "Root-cause analysis",
+    "Materials characterisation and testing",
+    "IP support and expert witness",
+    "Batteries and energy storage",
+    "Specialty chemicals",
+    "Adhesives, sealants and coatings",
+    "Composites"
   ]
 }
 </script>
@@ -59,394 +39,189 @@
 
 <a class="skip-link" href="#main">Skip to main content</a>
 
-<header class="site-header" data-nav-root>
+<header class="site-header">
   <div class="container">
-    <nav class="nav" aria-label="Primary">
-      <a class="brand" href="index.html">
-        <svg class="brand__mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-          <path d="M16 3 28 10v14L16 31 4 24V10z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
-          <path d="M16 3v10M28 10l-12 7M4 10l12 7M16 17v14" stroke="currentColor" stroke-width="1.1" stroke-opacity=".45"/>
-          <circle cx="16" cy="17" r="3.4" fill="currentColor"/>
-        </svg>
-        <span class="brand__name">GreenChem<em>X</em></span>
-      </a>
-
+    <nav class="nav" aria-label="Main">
+      <a class="brand" href="index.html"><svg class="brand__mark" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 3 28 10v14L16 31 4 24V10z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M16 3v10M28 10l-12 7M4 10l12 7M16 17v14" stroke="currentColor" stroke-width="1.1" stroke-opacity=".45"/><circle cx="16" cy="17" r="3.4" fill="currentColor"/></svg><span class="brand__name">GreenChem<em>X</em></span></a>
       <ul class="nav__links">
         <li><a class="nav__link" href="index.html" aria-current="page">Home</a></li>
-        <li class="nav__item">
-          <button class="nav__link nav__trigger" type="button" data-menu-trigger="capabilities"
-                  aria-expanded="false" aria-controls="menu-capabilities">Capabilities <svg class="nav__chev" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <li class="nav__item nav__item--sub">
+          <a class="nav__link" href="industries.html">Industries</a>
+          <button class="nav__sub-toggle" type="button" aria-expanded="false" aria-controls="menu-industries"><span class="sr-only">Show Industries pages</span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+          <ul class="nav__menu" id="menu-industries" hidden>
+            <li><a href="industries.html#batteries"><b>Batteries &amp; energy storage</b><span>Capacity fade, gas, coatings, safety</span></a></li>
+            <li><a href="industries.html#chemicals"><b>Specialty chemicals</b><span>Impurities, crystal form, stability</span></a></li>
+            <li><a href="industries.html#adhesives"><b>Adhesives, sealants &amp; coatings</b><span>Surfaces, cure, durability</span></a></li>
+            <li><a href="industries.html#composites"><b>Composites</b><span>Porosity, cure, joints</span></a></li>
+          </ul>
         </li>
-        <li class="nav__item">
-          <button class="nav__link nav__trigger" type="button" data-menu-trigger="industries"
-                  aria-expanded="false" aria-controls="menu-industries">Industries <svg class="nav__chev" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <li class="nav__item nav__item--sub">
+          <a class="nav__link" href="capabilities.html">Capabilities</a>
+          <button class="nav__sub-toggle" type="button" aria-expanded="false" aria-controls="menu-capabilities"><span class="sr-only">Show Capabilities pages</span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+          <ul class="nav__menu" id="menu-capabilities" hidden>
+            <li><a href="capabilities.html#root-cause"><b>Root-cause analysis</b><span>Identify possible mechanisms, then test them</span></a></li>
+            <li><a href="capabilities.html#characterisation"><b>Materials characterisation &amp; testing</b><span>Identify the material and assess how it may age</span></a></li>
+            <li><a href="capabilities.html#ip-support"><b>IP support &amp; expert witness</b><span>Technical evidence for patents and disputes</span></a></li>
+          </ul>
+        </li>
+        <li class="nav__item nav__item--sub">
+          <button class="nav__link nav__sub-toggle nav__sub-toggle--label" type="button" aria-expanded="false" aria-controls="menu-resources">Resources <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+          <ul class="nav__menu nav__menu--resources" id="menu-resources" hidden>
+            <li><a href="case-studies.html"><b>Case Studies</b><span>Investigations written up in full</span></a></li>
+            <li><a href="insights.html"><b>Market Insight</b><span>Materials and chemicals markets</span></a></li>
+            <li><a href="news.html"><b>Daily News</b><span>Short summaries, each weekday</span></a></li>
+            <li><a href="technical-notes.html"><b>Technical Notes</b><span>Two series of notes</span></a></li>
+            <li class="nav__menu-sub"><a href="library-notes.html"><b>Library Notes</b><span>Concepts from reference books</span></a></li>
+            <li class="nav__menu-sub"><a href="technology-developments.html"><b>Latest Technology Developments</b><span>Weekly publications and patents</span></a></li>
+            <li><a href="https://data.greenchemx.com/" target="_blank" rel="noopener"><b class="ext">Chemical Database<span class="sr-only"> (opens in a new tab)</span></b><span>Free, searchable chemical data</span></a></li>
+          </ul>
         </li>
         <li><a class="nav__link" href="about.html">About</a></li>
-        <li><a class="nav__link" href="case-studies.html">Case Studies</a></li>
-        <li><a class="nav__link" href="insights.html">Insights</a></li>
-        <li><a class="nav__link" href="https://data.greenchemx.com/">Database</a></li>
       </ul>
-
       <div class="nav__actions">
-        <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Switch to dark theme">
-          <svg class="icon-sun" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
-            <circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>
-          </svg>
-          <svg class="icon-moon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>
-          </svg>
-        </button>
-        <a class="btn btn--primary nav__cta" href="contact.html">Start a conversation</a>
-        <button class="icon-btn nav__toggle" type="button" data-nav-open aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
-        </button>
+        <a class="btn btn--primary nav__cta" href="contact.html">Start an enquiry</a>
+        <button class="nav__toggle" type="button" data-nav-open aria-expanded="false" aria-controls="mobile-nav"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>Menu</button>
       </div>
     </nav>
   </div>
-
-  <div class="megamenu" id="menu-capabilities" data-menu-panel="capabilities" hidden>
-    <div class="container megamenu__inner">
-        <div class="megamenu__col">
-          <p class="megamenu__label" id="mm-cap">Capabilities</p>
-          <ul class="megamenu__list" aria-labelledby="mm-cap">
-            <li>
-              <a class="mm-item" href="capabilities.html#failure-analysis">
-                <span class="mm-item__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/><path d="M7.5 10.5h6M10.5 7.5v6" stroke-opacity=".5"/></svg></span>
-                <span>
-                  <span class="mm-item__title">Failure &amp; root-cause analysis</span>
-                  <span class="mm-item__desc">Find the mechanism, then prove it</span>
-                </span>
-              </a>
-            </li>
-            <li>
-              <a class="mm-item" href="capabilities.html#scale-up">
-                <span class="mm-item__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19h4v-7H4zM10 19h4V8h-4zM16 19h4V4h-4z"/><path d="M2 21.5h20" stroke-opacity=".5"/></svg></span>
-                <span>
-                  <span class="mm-item__title">Process engineering &amp; scale-up</span>
-                  <span class="mm-item__desc">Close the bench-to-plant gap</span>
-                </span>
-              </a>
-            </li>
-            <li>
-              <a class="mm-item" href="capabilities.html#characterization">
-                <span class="mm-item__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5 18 7v7l-6 3.5-6-3.5V7z" stroke-opacity=".55"/><circle cx="10.5" cy="10.5" r="4"/><path d="m13.5 13.5 4.5 4.5"/></svg></span>
-                <span>
-                  <span class="mm-item__title">Advanced characterization &amp; materials testing</span>
-                  <span class="mm-item__desc">Know what the material actually is</span>
-                </span>
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div class="megamenu__col">
-          <p class="megamenu__label" id="mm-eng">How we engage</p>
-          <ul class="megamenu__list" aria-labelledby="mm-eng">
-            <li>
-              <a class="mm-item" href="capabilities.html#engagement-models">
-                <span class="mm-item__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3.5" width="18" height="5" rx="1.4"/><rect x="3" y="11" width="18" height="5" rx="1.4"/><path d="M6.5 19.5h11"/></svg></span>
-                <span>
-                  <span class="mm-item__title">Engagement models</span>
-                  <span class="mm-item__desc">Three ways to work with us</span>
-                </span>
-              </a>
-            </li>
-            <li>
-              <a class="mm-item" href="capabilities.html#practicalities">
-                <span class="mm-item__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.2"/><path d="M9.6 9.4a2.5 2.5 0 1 1 3.4 2.3c-.7.3-1 .9-1 1.7"/><path d="M12 17h.01"/></svg></span>
-                <span>
-                  <span class="mm-item__title">Practicalities</span>
-                  <span class="mm-item__desc">Laboratories, IP, confidentiality</span>
-                </span>
-              </a>
-            </li>
-            <li>
-              <a class="mm-item" href="about.html#terms">
-                <span class="mm-item__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2.5h8l4.5 4.5v14.5H6z"/><path d="M14 2.5V7h4.5" stroke-opacity=".6"/><path d="M9 12h6M9 16h6" stroke-opacity=".6"/></svg></span>
-                <span>
-                  <span class="mm-item__title">Engagement terms</span>
-                  <span class="mm-item__desc">What you can hold us to</span>
-                </span>
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div class="megamenu__promo">
-          <h3>Not sure which you need?</h3>
-          <p>Describe the symptom. Working out which capability applies is our job, and we will tell you honestly if the answer is none of them.</p>
-          <p><a class="link" href="contact.html">Describe your problem
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-          </a></p>
-        </div>
-    </div>
-  </div>
-
-  <div class="megamenu" id="menu-industries" data-menu-panel="industries" hidden>
-    <div class="container megamenu__inner">
-        <div class="megamenu__col">
-          <p class="megamenu__label" id="mm-ind-0">Electronics &amp; energy</p>
-          <ul class="megamenu__list" aria-labelledby="mm-ind-0">
-            <li>
-              <a class="mm-item" href="industries.html#semiconductors" style="--sector: var(--sig-semi)">
-                <span class="mm-item__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5.5" y="5.5" width="13" height="13" rx="1.6"/><rect x="9.5" y="9.5" width="5" height="5" rx=".8"/><path d="M9 2.5v3M15 2.5v3M9 18.5v3M15 18.5v3M2.5 9h3M2.5 15h3M18.5 9h3M18.5 15h3" stroke-opacity=".65"/></svg></span>
-                <span>
-                  <span class="mm-item__title">Semiconductors</span>
-                  <span class="mm-item__desc">Yield, thin films, packaging stress</span>
-                </span>
-              </a>
-            </li>
-            <li>
-              <a class="mm-item" href="industries.html#photovoltaics" style="--sector: var(--sig-solar)">
-                <span class="mm-item__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 14.5h17l-2-8.5h-13z"/><path d="M12 6v8.5M8.4 6 7.2 14.5M15.6 6l1.2 8.5M4.6 10.2h14.8" stroke-opacity=".6"/><path d="M12 14.5v6M9 20.5h6"/></svg></span>
-                <span>
-                  <span class="mm-item__title">Solar &amp; photovoltaics</span>
-                  <span class="mm-item__desc">Degradation, encapsulants, PID</span>
-                </span>
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div class="megamenu__col">
-          <p class="megamenu__label" id="mm-ind-1">Storage &amp; chemistry</p>
-          <ul class="megamenu__list" aria-labelledby="mm-ind-1">
-            <li>
-              <a class="mm-item" href="industries.html#batteries" style="--sector: var(--sig-batt)">
-                <span class="mm-item__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="16.5" height="10" rx="2"/><path d="M21.8 10.2v3.6"/><path d="M11.4 9.4 8.8 12.6h3.4l-2.4 3.2"/></svg></span>
-                <span>
-                  <span class="mm-item__title">Batteries &amp; energy storage</span>
-                  <span class="mm-item__desc">Capacity fade, coating, safety</span>
-                </span>
-              </a>
-            </li>
-            <li>
-              <a class="mm-item" href="industries.html#chemicals" style="--sector: var(--sig-chem)">
-                <span class="mm-item__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.2 2.8h5.6"/><path d="M10.2 2.8v6.4L5 18a2 2 0 0 0 1.7 3h10.6a2 2 0 0 0 1.7-3l-5.2-8.8V2.8"/><path d="M7.6 15.2h8.8" stroke-opacity=".6"/></svg></span>
-                <span>
-                  <span class="mm-item__title">Specialty chemicals</span>
-                  <span class="mm-item__desc">Impurities, scale-up, crystallisation</span>
-                </span>
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div class="megamenu__col">
-          <p class="megamenu__label" id="mm-ind-2">Interfaces &amp; structures</p>
-          <ul class="megamenu__list" aria-labelledby="mm-ind-2">
-            <li>
-              <a class="mm-item" href="industries.html#adhesives" style="--sector: var(--sig-adhesive)">
-                <span class="mm-item__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3.5" width="18" height="3.6" rx="1"/><rect x="3" y="16.9" width="18" height="3.6" rx="1"/><path d="M12 7.1c-1.9 2-2.9 3.2-2.9 4.6a2.9 2.9 0 0 0 5.8 0c0-1.4-1-2.6-2.9-4.6z"/></svg></span>
-                <span>
-                  <span class="mm-item__title">Adhesives &amp; coatings</span>
-                  <span class="mm-item__desc">Surface prep, cure, durability</span>
-                </span>
-              </a>
-            </li>
-            <li>
-              <a class="mm-item" href="industries.html#composites" style="--sector: var(--sig-composite)">
-                <span class="mm-item__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.8 2.5 7.4 12 12l9.5-4.6z"/><path d="M2.5 12 12 16.6 21.5 12" stroke-opacity=".7"/><path d="M2.5 16.6 12 21.2l9.5-4.6" stroke-opacity=".45"/></svg></span>
-                <span>
-                  <span class="mm-item__title">Composites</span>
-                  <span class="mm-item__desc">Porosity, cure cycle, joints</span>
-                </span>
-              </a>
-            </li>
-          </ul>
-        </div>
-    </div>
-  </div>
 </header>
 
-<div class="mobile-nav" id="mobile-nav" aria-hidden="true">
+<div class="drawer-backdrop" hidden></div>
+<div class="mobile-nav" id="mobile-nav" role="dialog" aria-modal="true" aria-label="Menu" hidden>
   <div class="mobile-nav__head">
-    <span class="brand">
-        <svg class="brand__mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-          <path d="M16 3 28 10v14L16 31 4 24V10z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
-          <circle cx="16" cy="17" r="3.4" fill="currentColor"/>
-        </svg>
-        <span class="brand__name">GreenChem<em>X</em></span>
-    </span>
-    <button class="icon-btn" type="button" data-nav-close aria-label="Close menu">
-      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
-    </button>
+    <a class="brand" href="index.html"><svg class="brand__mark" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 3 28 10v14L16 31 4 24V10z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M16 3v10M28 10l-12 7M4 10l12 7M16 17v14" stroke="currentColor" stroke-width="1.1" stroke-opacity=".45"/><circle cx="16" cy="17" r="3.4" fill="currentColor"/></svg><span class="brand__name">GreenChem<em>X</em></span></a>
+    <button class="mobile-nav__close" type="button" data-nav-close><span class="sr-only">Close menu</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
   </div>
-
-  <nav aria-label="Mobile">
-    <a class="mobile-nav__link" href="index.html" aria-current="page">Home</a>
-    <details class="mobile-nav__group">
-      <summary class="mobile-nav__link">Capabilities <svg class="mobile-nav__chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
-      <ul class="mobile-nav__sub">
-        <li><a href="capabilities.html#failure-analysis"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/><path d="M7.5 10.5h6M10.5 7.5v6" stroke-opacity=".5"/></svg><span>Failure &amp; root-cause analysis</span></a></li>
-        <li><a href="capabilities.html#scale-up"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19h4v-7H4zM10 19h4V8h-4zM16 19h4V4h-4z"/><path d="M2 21.5h20" stroke-opacity=".5"/></svg><span>Process engineering &amp; scale-up</span></a></li>
-        <li><a href="capabilities.html#characterization"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5 18 7v7l-6 3.5-6-3.5V7z" stroke-opacity=".55"/><circle cx="10.5" cy="10.5" r="4"/><path d="m13.5 13.5 4.5 4.5"/></svg><span>Advanced characterization &amp; materials testing</span></a></li>
-        <li><a href="capabilities.html#engagement-models"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3.5" width="18" height="5" rx="1.4"/><rect x="3" y="11" width="18" height="5" rx="1.4"/><path d="M6.5 19.5h11"/></svg><span>Engagement models</span></a></li>
-        <li><a href="capabilities.html#practicalities"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.2"/><path d="M9.6 9.4a2.5 2.5 0 1 1 3.4 2.3c-.7.3-1 .9-1 1.7"/><path d="M12 17h.01"/></svg><span>Practicalities</span></a></li>
-        <li><a href="about.html#terms"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2.5h8l4.5 4.5v14.5H6z"/><path d="M14 2.5V7h4.5" stroke-opacity=".6"/><path d="M9 12h6M9 16h6" stroke-opacity=".6"/></svg><span>Engagement terms</span></a></li>
-      </ul>
-    </details>
-    <details class="mobile-nav__group">
-      <summary class="mobile-nav__link">Industries <svg class="mobile-nav__chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
-      <ul class="mobile-nav__sub">
-        <li><a href="industries.html#semiconductors" style="--sector: var(--sig-semi)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5.5" y="5.5" width="13" height="13" rx="1.6"/><rect x="9.5" y="9.5" width="5" height="5" rx=".8"/><path d="M9 2.5v3M15 2.5v3M9 18.5v3M15 18.5v3M2.5 9h3M2.5 15h3M18.5 9h3M18.5 15h3" stroke-opacity=".65"/></svg><span>Semiconductors</span></a></li>
-        <li><a href="industries.html#photovoltaics" style="--sector: var(--sig-solar)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 14.5h17l-2-8.5h-13z"/><path d="M12 6v8.5M8.4 6 7.2 14.5M15.6 6l1.2 8.5M4.6 10.2h14.8" stroke-opacity=".6"/><path d="M12 14.5v6M9 20.5h6"/></svg><span>Solar &amp; photovoltaics</span></a></li>
-        <li><a href="industries.html#batteries" style="--sector: var(--sig-batt)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="16.5" height="10" rx="2"/><path d="M21.8 10.2v3.6"/><path d="M11.4 9.4 8.8 12.6h3.4l-2.4 3.2"/></svg><span>Batteries &amp; energy storage</span></a></li>
-        <li><a href="industries.html#chemicals" style="--sector: var(--sig-chem)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.2 2.8h5.6"/><path d="M10.2 2.8v6.4L5 18a2 2 0 0 0 1.7 3h10.6a2 2 0 0 0 1.7-3l-5.2-8.8V2.8"/><path d="M7.6 15.2h8.8" stroke-opacity=".6"/></svg><span>Specialty chemicals</span></a></li>
-        <li><a href="industries.html#adhesives" style="--sector: var(--sig-adhesive)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3.5" width="18" height="3.6" rx="1"/><rect x="3" y="16.9" width="18" height="3.6" rx="1"/><path d="M12 7.1c-1.9 2-2.9 3.2-2.9 4.6a2.9 2.9 0 0 0 5.8 0c0-1.4-1-2.6-2.9-4.6z"/></svg><span>Adhesives &amp; coatings</span></a></li>
-        <li><a href="industries.html#composites" style="--sector: var(--sig-composite)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.8 2.5 7.4 12 12l9.5-4.6z"/><path d="M2.5 12 12 16.6 21.5 12" stroke-opacity=".7"/><path d="M2.5 16.6 12 21.2l9.5-4.6" stroke-opacity=".45"/></svg><span>Composites</span></a></li>
-      </ul>
-    </details>
-    <a class="mobile-nav__link" href="about.html">About</a>
-    <a class="mobile-nav__link" href="case-studies.html">Case Studies</a>
-    <a class="mobile-nav__link" href="insights.html">Insights</a>
-    <a class="mobile-nav__link" href="https://data.greenchemx.com/">Database</a>
+  <nav class="mobile-nav__body" aria-label="Mobile">
+    <ul class="mobile-nav__list">
+      <li><a class="mobile-nav__link" href="index.html" aria-current="page">Home</a></li>
+      <li>
+        <a class="mobile-nav__link" href="industries.html">Industries</a>
+        <ul class="mobile-nav__sub">
+          <li><a href="industries.html#batteries">Batteries &amp; energy storage</a></li>
+          <li><a href="industries.html#chemicals">Specialty chemicals</a></li>
+          <li><a href="industries.html#adhesives">Adhesives, sealants &amp; coatings</a></li>
+          <li><a href="industries.html#composites">Composites</a></li>
+        </ul>
+      </li>
+      <li>
+        <a class="mobile-nav__link" href="capabilities.html">Capabilities</a>
+        <ul class="mobile-nav__sub">
+          <li><a href="capabilities.html#root-cause">Root-cause analysis</a></li>
+          <li><a href="capabilities.html#characterisation">Materials characterisation &amp; testing</a></li>
+          <li><a href="capabilities.html#ip-support">IP support &amp; expert witness</a></li>
+        </ul>
+      </li>
+      <li>
+        <p class="mobile-nav__link mobile-nav__label" id="mnav-resources">Resources</p>
+        <ul class="mobile-nav__sub" aria-labelledby="mnav-resources">
+          <li><a href="case-studies.html">Case Studies</a></li>
+          <li><a href="insights.html">Market Insight</a></li>
+          <li><a href="news.html">Daily News</a></li>
+          <li><a href="technical-notes.html">Technical Notes</a></li>
+          <li class="mobile-nav__deep"><a href="library-notes.html">Library Notes</a></li>
+          <li class="mobile-nav__deep"><a href="technology-developments.html">Latest Technology Developments</a></li>
+          <li><a class="ext" href="https://data.greenchemx.com/" target="_blank" rel="noopener">Chemical Database<span class="sr-only"> (opens in a new tab)</span></a></li>
+        </ul>
+      </li>
+      <li><a class="mobile-nav__link" href="about.html">About</a></li>
+    </ul>
+    <a class="btn btn--primary btn--lg" href="contact.html">Start an enquiry</a>
   </nav>
-
-  <a class="btn btn--primary btn--lg" href="contact.html">Start a conversation</a>
-  <p class="mobile-nav__meta">A senior engineer replies within two working days.</p>
 </div>
 
 <main id="main">
 
-  <!-- ===================================================================== -->
-  <!-- Hero                                                                  -->
-  <!-- ===================================================================== -->
-  <section class="hero">
-    <img class="hero__photo" src="assets/img/hero-molecule.webp" alt="" aria-hidden="true"
-         width="1600" height="873" fetchpriority="high" decoding="async">
-    <canvas class="hero__canvas" id="hero-canvas" aria-hidden="true"></canvas>
+  <section class="hero" aria-labelledby="hero-h">
     <div class="container">
-      <div class="hero__inner">
-        <div>
-          <p class="eyebrow eyebrow--inverse">Materials science &#183; Chemistry &#183; Chemical engineering</p>
-          <h1>Materials problems, <span class="emph">solved at the root.</span></h1>
-          <p class="hero__lede">
-            GreenChemX is a technical consulting firm providing deep expertise in materials
-            science, chemistry and chemical engineering. Our work spans data acquisition,
-            data visualization and data interpretation, and extends into intellectual-property
-            support &mdash; expert witness testimony, evidence-of-use analysis, claim chart
-            analysis, patentability analysis and patent drafting.
-          </p>
-          <div class="btn-row hero__actions">
-            <a class="btn btn--primary btn--lg" href="contact.html">
-              Describe your problem
-              <svg class="arrow" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M5 12h14M13 6l6 6-6 6"/>
-              </svg>
-            </a>
-            <a class="btn btn--secondary btn--lg" href="capabilities.html">See how we work</a>
-          </div>
+      <p class="eyebrow">Materials engineering consultancy</p>
+      <div class="thesis">
+        <h1 id="hero-h">
+          <span class="line">Materials investigation</span>
+          <span class="line">and testing, for decisions</span>
+          <span class="line line--em">based on evidence.</span>
+        </h1>
+        <a class="tag" href="capabilities.html#root-cause">Root-cause analysis</a>
+        <a class="tag" href="capabilities.html#characterisation">Materials characterisation &amp; testing</a>
+        <a class="tag" href="capabilities.html#ip-support">IP support &amp; expert witness</a>
+      </div>
+      <div class="hero__foot">
+        <p>GreenChemX provides root-cause analysis, materials characterisation &amp; testing, and IP support &amp; expert witness services for four industries: batteries &amp; energy storage; specialty chemicals; adhesives, sealants &amp; coatings; and composites. Measurements become evidence that engineers, managers and legal teams can examine and act on. Majid Sharifi leads the work personally and brings in independent specialists and accredited laboratories as each project requires.</p>
+        <div class="actions">
+          <a class="btn btn--primary btn--lg" href="contact.html">Start an enquiry</a>
+          <a class="btn btn--ghost btn--lg" href="industries.html">See industries</a>
         </div>
-
-        <dl class="hero__aside">
-          <div>
-            <dt>Response</dt>
-            <dd><strong>48 h</strong>A senior engineer reads your problem and replies &mdash; not a sales team.</dd>
-          </div>
-          <div>
-            <dt>First technical read</dt>
-            <dd><strong>10 days</strong>An initial hypothesis, a test plan and a written scope before you commit budget.</dd>
-          </div>
-          <div>
-            <dt>Typical engagement</dt>
-            <dd><strong>6&ndash;14 wks</strong>Fixed scope, fixed fee, named engineers. No open-ended retainers.</dd>
-          </div>
-        </dl>
       </div>
     </div>
   </section>
 
-  <!-- ===================================================================== -->
-  <!-- Credibility strip                                                     -->
-  <!-- ===================================================================== -->
-  <div class="credstrip">
-    <div class="container credstrip__inner">
-      <span class="credstrip__label">Sectors served</span>
-      <ul class="credstrip__items">
-        <li>Semiconductors</li>
-        <li>Photovoltaics</li>
-        <li>Energy storage</li>
-        <li>Specialty chemicals</li>
-        <li>Adhesives &amp; sealants</li>
-        <li>Composites</li>
+  <section class="section section--home section--mist" aria-labelledby="cap-h">
+    <div class="container">
+      <div class="sec-head" data-reveal>
+        <p class="eyebrow">Capabilities</p>
+        <h2 id="cap-h">Three lines of work, one standard of evidence.</h2>
+      </div>
+      <div class="caps" data-stagger>
+        <article class="cap">
+          <h3>Root-cause analysis</h3>
+          <p>When a material, bond or component behaves differently from what was expected, the investigation tests possible mechanisms against the evidence and identifies what remains uncertain.</p>
+          <a class="more" href="capabilities.html#root-cause">Root-cause analysis</a>
+        </article>
+        <article class="cap">
+          <h3>Materials characterisation &amp; testing</h3>
+          <p>Confirm what a material is, how it compares with its specification or with a new supplier's lot, and how it may age in service.</p>
+          <a class="more" href="capabilities.html#characterisation">Materials characterisation &amp; testing</a>
+        </article>
+        <article class="cap">
+          <h3>IP support &amp; expert witness</h3>
+          <p>Technical analysis for patent matters and disputes: evidence of use, claim charts, technical comparison with prior art, and independent expert opinion <span class="confirm-tag">CONFIRM: expert witness services</span>.</p>
+          <a class="more" href="capabilities.html#ip-support">IP support &amp; expert witness</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--home" aria-labelledby="ind-h">
+    <div class="container side-index">
+      <div class="side-index__head" data-reveal>
+        <p class="eyebrow">Industries</p>
+        <h2 id="ind-h">Four industries, examined at the materials level.</h2>
+        <p><a class="more" href="industries.html">See industries</a></p>
+      </div>
+      <ul class="index-list index-list--compact" data-stagger>
+        <li><a href="industries.html#batteries"><b>Batteries &amp; energy storage</b><span>Capacity fade, gas generation, electrode coatings, safety materials</span></a></li>
+        <li><a href="industries.html#chemicals"><b>Specialty chemicals</b><span>Impurities, crystal form, thermal stability</span></a></li>
+        <li><a href="industries.html#adhesives"><b>Adhesives, sealants &amp; coatings</b><span>Surface preparation, cure, durability</span></a></li>
+        <li><a href="industries.html#composites"><b>Composites</b><span>Porosity, cure cycles, joints</span></a></li>
       </ul>
     </div>
-  </div>
+  </section>
 
-  <!-- ===================================================================== -->
-  <!-- Capability pillars                                                    -->
-  <!-- ===================================================================== -->
-  <section class="section section--tight">
+  <section class="section section--home section--raised" aria-labelledby="also-h">
     <div class="container">
-      <div class="section-head section-head--split" data-reveal>
-        <div>
-          <p class="eyebrow">What we are called in for</p>
-          <h2>Three kinds of problem, one way of working.</h2>
-        </div>
-        <p class="lede">
-          Most of our work arrives the same way: something measurable has gone wrong,
-          the internal team has exhausted the obvious causes, and a customer or a
-          launch date is now at risk.
-        </p>
+      <div class="sec-head" data-reveal>
+        <p class="eyebrow">Also from GreenChemX</p>
+        <h2 id="also-h">Reading and reference.</h2>
       </div>
-
-      <div class="grid grid--4" data-reveal-group>
-        <a class="card card--link card--compact" href="capabilities.html#failure-analysis" data-reveal>
-          <svg class="card__icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="14" cy="14" r="9"/><path d="M20.5 20.5 28 28"/><path d="M10 14h8M14 10v8" stroke-opacity=".5"/>
-          </svg>
-          <span class="card__index" aria-hidden="true">01</span>
-          <h3>Failure &amp; root-cause analysis</h3>
-          <p>We find the mechanism, then prove it.</p>
-        </a>
-
-        <a class="card card--link card--compact" href="capabilities.html#scale-up" data-reveal>
-          <svg class="card__icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M4 25h6V15H4zM13 25h6V9h-6zM22 25h6V4h-6z"/><path d="M2 29h28" stroke-opacity=".55"/>
-          </svg>
-          <span class="card__index" aria-hidden="true">02</span>
-          <h3>Process engineering &amp; scale-up</h3>
-          <p>The chemistry worked at 200&#160;mL. Now it has to work at 2&#160;m&#179;.</p>
-        </a>
-
-        <a class="card card--link card--compact" href="capabilities.html#characterization" data-reveal>
-          <svg class="card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M12 3.5 18 7v7l-6 3.5-6-3.5V7z" stroke-opacity=".55"/><circle cx="10.5" cy="10.5" r="4"/><path d="m13.5 13.5 4.5 4.5"/>
-          </svg>
-          <span class="card__index" aria-hidden="true">03</span>
-          <h3>Advanced characterization &amp; materials testing</h3>
-          <p>Know what the material actually is, not what the datasheet says.</p>
-        </a>
-      </div>
-
-      <div class="mt-6" data-reveal>
-        <a class="link" href="capabilities.html">
-          Full capability detail, engagement models and process
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-        </a>
-      </div>
+      <ul class="tiles" data-stagger>
+        <!-- cs-slot:home -->
+        <li><a class="tile" href="case-study-drone-bond-xps.html"><h3>Case study</h3><p>Drone bonded joints: how surface analysis narrowed down the most likely cause of adhesive separation in carbon-fibre joints.</p><span class="more">Read the case study</span></a></li> <!-- shown by tools/build-nav.py once case-studies.html and case-study-drone-bond-xps.html exist -->
+        <!-- /cs-slot -->
+        <li><a class="tile" href="insights.html"><h3>Market Insight</h3><p>Analysis of materials and chemicals markets, written from a materials perspective.</p><span class="more">Read Market Insight</span></a></li>
+        <li><a class="tile" href="https://data.greenchemx.com/" target="_blank" rel="noopener"><h3>Chemical Database</h3><p>A free, searchable reference of chemical data at data.greenchemx.com.</p><span class="more">Open the database<span class="sr-only"> (opens in a new tab)</span></span></a></li>
+      </ul>
     </div>
   </section>
 
-  <!-- ===================================================================== -->
-  <!-- CTA                                                                   -->
-  <!-- ===================================================================== -->
-  <section class="cta-band cta-band--tight">
-    <span class="art art--semiconductors cta-band__grid" aria-hidden="true"></span>
-    <div class="container">
-      <div class="cta-band__inner">
-        <div>
-          <h2>Tell us what broke.</h2>
-          <p>
-            Send the symptoms and whatever data you have. A senior engineer reads every
-            enquiry and replies within two working days &mdash; with a real technical
-            opinion, or an honest referral elsewhere.
-          </p>
-        </div>
-        <div class="btn-row">
-          <a class="btn btn--primary btn--lg" href="contact.html">
-            Start a conversation
-            <svg class="arrow" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-          </a>
-          <a class="btn btn--on-inverse btn--lg" href="mailto:info@greenchemx.com">Email us directly</a>
-        </div>
+  <section class="close-band close-band--home" aria-labelledby="close-h">
+    <div class="container" data-reveal>
+      <div>
+        <h2 id="close-h">A materials question that needs evidence?</h2>
+        <p>Describe it in a few lines. The reply will say whether GreenChemX is the right fit. <span class="confirm-tag">CONFIRM: reply time and content</span></p>
+      </div>
+      <div class="actions">
+        <a class="btn btn--primary btn--lg" href="contact.html">Start an enquiry</a>
+        <a class="btn btn--ghost btn--lg" href="industries.html">See industries</a>
       </div>
     </div>
   </section>
@@ -457,52 +232,49 @@
   <div class="container">
     <div class="footer__grid">
       <div class="footer__about">
-        <a class="brand" href="index.html">
-          <svg class="brand__mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-            <path d="M16 3 28 10v14L16 31 4 24V10z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
-            <circle cx="16" cy="17" r="3.4" fill="currentColor"/>
-          </svg>
-          <span class="brand__name">GreenChem<em>X</em></span>
-        </a>
-        <p>
-          Independent technical consulting in materials science, chemistry and chemical
-          engineering. Evidence-led, fixed-scope, senior-only.
-        </p>
+        <a class="brand" href="index.html"><svg class="brand__mark" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 3 28 10v14L16 31 4 24V10z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M16 3v10M28 10l-12 7M4 10l12 7M16 17v14" stroke="currentColor" stroke-width="1.1" stroke-opacity=".45"/><circle cx="16" cy="17" r="3.4" fill="currentColor"/></svg><span class="brand__name">GreenChem<em>X</em></span></a>
+        <p>Materials engineering consultancy led by Majid Sharifi. Investigation, evidence and decisions on materials.</p>
+        <p><a class="link" href="mailto:info@greenchemx.com">info@greenchemx.com</a></p>
       </div>
-
       <div class="footer__col">
         <h2>Capabilities</h2>
         <ul>
-          <li><a href="capabilities.html#failure-analysis">Failure analysis</a></li>
-          <li><a href="capabilities.html#scale-up">Process engineering</a></li>
-          <li><a href="capabilities.html#characterization">Characterization</a></li>
+          <li><a href="capabilities.html#root-cause">Root-cause analysis</a></li>
+          <li><a href="capabilities.html#characterisation">Materials characterisation &amp; testing</a></li>
+          <li><a href="capabilities.html#ip-support">IP support &amp; expert witness</a></li>
         </ul>
       </div>
-
       <div class="footer__col">
         <h2>Industries</h2>
         <ul>
-          <li><a href="industries.html#semiconductors">Semiconductors</a></li>
-          <li><a href="industries.html#photovoltaics">Photovoltaics</a></li>
-          <li><a href="industries.html#batteries">Energy storage</a></li>
+          <li><a href="industries.html#batteries">Batteries &amp; energy storage</a></li>
+          <li><a href="industries.html#chemicals">Specialty chemicals</a></li>
+          <li><a href="industries.html#adhesives">Adhesives, sealants &amp; coatings</a></li>
           <li><a href="industries.html#composites">Composites</a></li>
         </ul>
       </div>
-
       <div class="footer__col">
-        <h2>Firm</h2>
+        <h2>Resources</h2>
+        <ul>
+          <li><a href="case-studies.html">Case Studies</a></li>
+          <li><a href="insights.html">Market Insight</a></li>
+          <li><a href="news.html">Daily News</a></li>
+          <li><a href="technical-notes.html">Technical Notes</a></li>
+          <li><a class="ext" href="https://data.greenchemx.com/" target="_blank" rel="noopener">Chemical Database<span class="sr-only"> (opens in a new tab)</span></a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h2>GreenChemX</h2>
         <ul>
           <li><a href="about.html">About</a></li>
-          <li><a href="insights.html">Insights</a></li>
           <li><a href="contact.html">Contact</a></li>
-          <li><a href="mailto:info@greenchemx.com">info@greenchemx.com</a></li>
         </ul>
       </div>
     </div>
-
     <div class="footer__bottom">
       <span>&copy; <span data-year>2026</span> GreenChemX. All rights reserved.</span>
-      <span class="mono">Confidentiality assured &#183; NDA before first technical call</span>
+      <span>Confidential enquiries. Mutual NDA available before any technical discussion. <span class="confirm-tag">CONFIRM: NDA</span></span>
+      <span>Privacy notice <span class="confirm-tag">CONFIRM: enquiry-data handling and privacy notice</span></span>
     </div>
   </div>
 </footer>
